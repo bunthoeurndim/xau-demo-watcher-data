@@ -1,5 +1,11 @@
 {
-  "version": null,
-  "updated_at": "2026-12-07T10:30:00.103789+00:00",
-  "files": {}
+  "version": "5791437306924cb9",
+  "updated_at": "2026-12-07T14:30:01.236020+00:00",
+  "files": {
+    "demo_state.json": {
+      "last_bar": "2026-12-07 21:00:00+07:00",
+      "pending": null,
+      "active": null
+    }
+  }
 }
