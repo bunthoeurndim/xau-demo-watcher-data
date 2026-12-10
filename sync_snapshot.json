@@ -1,9 +1,9 @@
 {
-  "version": "a45740f8ae3d822f",
-  "updated_at": "2026-12-10T14:45:00.518679+00:00",
+  "version": "199ed4fc6747e0c0",
+  "updated_at": "2026-12-10T14:52:38.918864+00:00",
   "files": {
     "demo_state.json": {
-      "last_bar": "2026-12-10 21:15:00+07:00",
+      "last_bar": "2026-12-10 21:30:00+07:00",
       "pending": null,
       "active": null
     },
