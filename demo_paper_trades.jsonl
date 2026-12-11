@@ -3,3 +3,5 @@
 {"type": "exit", "time": "2026-12-10 20:45:00+07:00", "side": "LONG", "outcome": "stop", "exit_price": 3772.91, "net_R": -1.03, "pnl_usd": -103, "entry": 3784.11, "entry_time": "2026-12-10 20:30:00+07:00"}
 {"type": "setup", "time": "2026-12-11 15:00:00+07:00", "side": "LONG", "level": 3702.76, "atr": 10.56}
 {"type": "retest_expired", "time": "2026-12-11 18:15:00+07:00", "side": "LONG", "level": 3702.76}
+{"type": "setup", "time": "2026-12-11 18:30:00+07:00", "side": "LONG", "level": 3735.21, "atr": 8.36}
+{"type": "blocked", "time": "2026-12-11 18:45:00+07:00", "side": "LONG", "reason": "usd_bias", "entry": 3737.17, "level": 3735.21}
