@@ -1,5 +1,5 @@
 {
-  "last_bar": "2026-12-14 10:45:00+07:00",
+  "last_bar": "2026-12-14 11:00:00+07:00",
   "strategies": {
     "prime": {
       "pending": null,
@@ -15,7 +15,7 @@
         "target": 3679.02,
         "stop_dist": 9.91,
         "entry_time": "2026-12-14 10:45:00+07:00",
-        "bars_held": 0,
+        "bars_held": 1,
         "ctx": {
           "fvg": false,
           "ob": false,
