@@ -1,0 +1,12 @@
+{
+  "last_entry_time": "2026-12-14 10:45:00+07:00",
+  "open_position": {
+    "position_id": "27554879",
+    "entry_time": "2026-12-14 10:45:00+07:00",
+    "side": "SHORT",
+    "strategy": "asia",
+    "close_key": "close-asia-2026-12-14 10:45:00+07:00-sell"
+  },
+  "pending_idempotency": "auto-asia-2026-12-14 10:45:00+07:00-sell",
+  "last_entry_strategy": "asia"
+}
