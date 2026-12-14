@@ -11,3 +11,4 @@
 {"type": "setup", "strategy": "prime", "time": "2026-12-14 15:00:00+07:00", "side": "SHORT", "level": 3699.79, "atr": 8.01}
 {"type": "setup", "strategy": "asia", "time": "2026-12-14 15:15:00+07:00", "side": "SHORT", "level": 3692.32, "atr": 8.22}
 {"type": "entry", "strategy": "asia", "time": "2026-12-14 15:30:00+07:00", "side": "SHORT", "entry": 3689.46, "stop": 3697.68, "target": 3668.91, "lots": 0.12, "level": 3692.32}
+{"type": "retest_expired", "strategy": "prime", "time": "2026-12-14 18:15:00+07:00", "side": "SHORT", "level": 3699.79}
