@@ -8,3 +8,4 @@
 {"type": "setup", "strategy": "asia", "time": "2026-12-14 10:30:00+07:00", "side": "SHORT", "level": 3703.54, "atr": 9.91}
 {"type": "entry", "strategy": "asia", "time": "2026-12-14 10:45:00+07:00", "side": "SHORT", "entry": 3703.8, "stop": 3713.7, "target": 3679.02, "lots": 0.1, "level": 3703.54}
 {"type": "exit", "strategy": "asia", "time": "2026-12-14 12:15:00+07:00", "side": "SHORT", "outcome": "stop", "exit_price": 3713.7, "net_R": -1.03, "pnl_usd": -103, "entry": 3703.8, "entry_time": "2026-12-14 10:45:00+07:00"}
+{"type": "setup", "strategy": "prime", "time": "2026-12-14 15:00:00+07:00", "side": "SHORT", "level": 3699.79, "atr": 8.01}
