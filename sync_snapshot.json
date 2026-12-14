@@ -1,9 +1,9 @@
 {
-  "version": "b6ef6b33bd87f601",
-  "updated_at": "2026-12-14T12:00:00.506340+00:00",
+  "version": "da5d59a639d6ba33",
+  "updated_at": "2026-12-14T12:15:05.571736+00:00",
   "files": {
     "demo_state.json": {
-      "last_bar": "2026-12-14 18:45:00+07:00",
+      "last_bar": "2026-12-14 19:00:00+07:00",
       "strategies": {
         "prime": {
           "pending": null,
@@ -11,21 +11,7 @@
         },
         "asia": {
           "pending": null,
-          "active": {
-            "dir": -1,
-            "strategy": "asia",
-            "entry": 3689.46,
-            "stop": 3697.68,
-            "target": 3668.91,
-            "stop_dist": 8.22,
-            "entry_time": "2026-12-14 15:30:00+07:00",
-            "bars_held": 13,
-            "ctx": {
-              "fvg": false,
-              "ob": false,
-              "disp_atr": 0.37
-            }
-          }
+          "active": null
         }
       }
     },
@@ -43,7 +29,8 @@
       "{\"type\": \"setup\", \"strategy\": \"prime\", \"time\": \"2026-12-14 15:00:00+07:00\", \"side\": \"SHORT\", \"level\": 3699.79, \"atr\": 8.01}",
       "{\"type\": \"setup\", \"strategy\": \"asia\", \"time\": \"2026-12-14 15:15:00+07:00\", \"side\": \"SHORT\", \"level\": 3692.32, \"atr\": 8.22}",
       "{\"type\": \"entry\", \"strategy\": \"asia\", \"time\": \"2026-12-14 15:30:00+07:00\", \"side\": \"SHORT\", \"entry\": 3689.46, \"stop\": 3697.68, \"target\": 3668.91, \"lots\": 0.12, \"level\": 3692.32}",
-      "{\"type\": \"retest_expired\", \"strategy\": \"prime\", \"time\": \"2026-12-14 18:15:00+07:00\", \"side\": \"SHORT\", \"level\": 3699.79}"
+      "{\"type\": \"retest_expired\", \"strategy\": \"prime\", \"time\": \"2026-12-14 18:15:00+07:00\", \"side\": \"SHORT\", \"level\": 3699.79}",
+      "{\"type\": \"exit\", \"strategy\": \"asia\", \"time\": \"2026-12-14 19:00:00+07:00\", \"side\": \"SHORT\", \"outcome\": \"stop\", \"exit_price\": 3697.68, \"net_R\": -1.04, \"pnl_usd\": -104, \"entry\": 3689.46, \"entry_time\": \"2026-12-14 15:30:00+07:00\"}"
     ],
     "eurusd_bias_cache.json": {
       "as_of": "2026-12-14",
@@ -54,20 +41,15 @@
     },
     "trader_state_demo.json": {
       "last_entry_time": "2026-12-14 15:30:00+07:00",
-      "open_position": {
-        "position_id": "27636310",
-        "entry_time": "2026-12-14 15:30:00+07:00",
-        "side": "SHORT",
-        "strategy": "asia",
-        "close_key": "close-asia-2026-12-14 15:30:00+07:00-sell"
-      },
+      "open_position": null,
       "pending_idempotency": "auto-asia-2026-12-14 15:30:00+07:00-sell",
       "last_entry_strategy": "asia"
     },
     "auto_trades_demo.jsonl": [
       "{\"strategy\": \"asia\", \"action\": \"placed\", \"entry_time\": \"2026-12-14 10:45:00+07:00\", \"side\": \"SHORT\", \"lots\": 0.1, \"entry\": 3703.8, \"stop\": 3713.7, \"target\": 3679.02, \"actual_risk_usd\": 99.0, \"open_status\": 202, \"ack\": {\"operation_id\": \"390718288411230208\", \"status\": \"accepted\", \"client_request_id\": \"auto-asia-2026-12-14-10-45-00-07-00-sell\"}, \"at\": \"2026-12-14T04:15:00+00:00\", \"mode\": \"live\"}",
       "{\"action\": \"already_closed\", \"strategy\": \"asia\", \"position_id\": \"27554879\", \"outcome\": \"stop\", \"at\": \"2026-12-14T05:45:00+00:00\", \"mode\": \"live\"}",
-      "{\"strategy\": \"asia\", \"action\": \"placed\", \"entry_time\": \"2026-12-14 15:30:00+07:00\", \"side\": \"SHORT\", \"lots\": 0.12, \"entry\": 3689.46, \"stop\": 3697.68, \"target\": 3668.91, \"actual_risk_usd\": 98.64, \"open_status\": 202, \"ack\": {\"operation_id\": \"390790012704129024\", \"status\": \"accepted\", \"client_request_id\": \"auto-asia-2026-12-14-15-30-00-07-00-sell\"}, \"at\": \"2026-12-14T09:00:00+00:00\", \"mode\": \"live\"}"
+      "{\"strategy\": \"asia\", \"action\": \"placed\", \"entry_time\": \"2026-12-14 15:30:00+07:00\", \"side\": \"SHORT\", \"lots\": 0.12, \"entry\": 3689.46, \"stop\": 3697.68, \"target\": 3668.91, \"actual_risk_usd\": 98.64, \"open_status\": 202, \"ack\": {\"operation_id\": \"390790012704129024\", \"status\": \"accepted\", \"client_request_id\": \"auto-asia-2026-12-14-15-30-00-07-00-sell\"}, \"at\": \"2026-12-14T09:00:00+00:00\", \"mode\": \"live\"}",
+      "{\"action\": \"already_closed\", \"strategy\": \"asia\", \"position_id\": \"27636310\", \"outcome\": \"stop\", \"at\": \"2026-12-14T12:15:05+00:00\", \"mode\": \"live\"}"
     ],
     "trade_journal.jsonl": [
       "{\"type\": \"setup\", \"time\": \"2026-12-11 15:00:00+07:00\", \"side\": \"LONG\", \"level\": 3702.76, \"atr\": 10.56, \"ctx\": {\"fvg\": true, \"ob\": false, \"disp_atr\": 1.08}, \"ts\": \"2026-12-11 17:45:01.047867+07:00\", \"brain\": \"1.0.0\"}",
@@ -78,7 +60,8 @@
       "{\"type\": \"exit\", \"strategy\": \"asia\", \"time\": \"2026-12-14 12:15:00+07:00\", \"side\": \"SHORT\", \"outcome\": \"stop\", \"exit_price\": 3713.7, \"net_R\": -1.03, \"pnl_usd\": -103, \"entry\": 3703.8, \"entry_time\": \"2026-12-14 10:45:00+07:00\", \"ctx\": {\"fvg\": false, \"ob\": false, \"disp_atr\": 0.35}, \"ts\": \"2026-12-14 12:45:00.528172+07:00\", \"brain\": \"1.1.1\"}",
       "{\"type\": \"setup\", \"strategy\": \"prime\", \"time\": \"2026-12-14 15:00:00+07:00\", \"side\": \"SHORT\", \"level\": 3699.79, \"atr\": 8.01, \"ctx\": {\"fvg\": false, \"ob\": false, \"disp_atr\": 0.86}, \"ts\": \"2026-12-14 15:30:00.520810+07:00\", \"brain\": \"1.1.1\"}",
       "{\"type\": \"setup\", \"strategy\": \"asia\", \"time\": \"2026-12-14 15:15:00+07:00\", \"side\": \"SHORT\", \"level\": 3692.32, \"atr\": 8.22, \"ctx\": {\"fvg\": true, \"ob\": false, \"disp_atr\": 0.37}, \"ts\": \"2026-12-14 15:45:00.388248+07:00\", \"brain\": \"1.1.1\"}",
-      "{\"type\": \"entry\", \"strategy\": \"asia\", \"time\": \"2026-12-14 15:30:00+07:00\", \"side\": \"SHORT\", \"entry\": 3689.46, \"stop\": 3697.68, \"target\": 3668.91, \"lots\": 0.12, \"level\": 3692.32, \"ctx\": {\"fvg\": false, \"ob\": false, \"disp_atr\": 0.37}, \"ts\": \"2026-12-14 16:00:00.725147+07:00\", \"brain\": \"1.1.1\"}"
+      "{\"type\": \"entry\", \"strategy\": \"asia\", \"time\": \"2026-12-14 15:30:00+07:00\", \"side\": \"SHORT\", \"entry\": 3689.46, \"stop\": 3697.68, \"target\": 3668.91, \"lots\": 0.12, \"level\": 3692.32, \"ctx\": {\"fvg\": false, \"ob\": false, \"disp_atr\": 0.37}, \"ts\": \"2026-12-14 16:00:00.725147+07:00\", \"brain\": \"1.1.1\"}",
+      "{\"type\": \"exit\", \"strategy\": \"asia\", \"time\": \"2026-12-14 19:00:00+07:00\", \"side\": \"SHORT\", \"outcome\": \"stop\", \"exit_price\": 3697.68, \"net_R\": -1.04, \"pnl_usd\": -104, \"entry\": 3689.46, \"entry_time\": \"2026-12-14 15:30:00+07:00\", \"ctx\": {\"fvg\": false, \"ob\": false, \"disp_atr\": 0.37}, \"ts\": \"2026-12-14 19:15:05.261905+07:00\", \"brain\": \"1.1.1\"}"
     ],
     "xauusd_m15_candles.jsonl": [
       "{\"time\": \"2026-12-09 17:00:00+07:00\", \"open\": 3783.3540000000003, \"high\": 3788.715, \"low\": 3780.5750000000003, \"close\": 3781.706, \"volume\": 3120.0}",
@@ -363,7 +346,8 @@
       "{\"time\": \"2026-12-14 18:00:00+07:00\", \"open\": 3680.869, \"high\": 3686.029, \"low\": 3679.027, \"close\": 3685.455, \"volume\": 2493.0}",
       "{\"time\": \"2026-12-14 18:15:00+07:00\", \"open\": 3685.518, \"high\": 3688.351, \"low\": 3683.35, \"close\": 3686.37, \"volume\": 2142.0}",
       "{\"time\": \"2026-12-14 18:30:00+07:00\", \"open\": 3686.342, \"high\": 3692.335, \"low\": 3685.212, \"close\": 3686.353, \"volume\": 2300.0}",
-      "{\"time\": \"2026-12-14 18:45:00+07:00\", \"open\": 3686.63, \"high\": 3692.2000000000003, \"low\": 3686.049, \"close\": 3690.448, \"volume\": 2249.0}"
+      "{\"time\": \"2026-12-14 18:45:00+07:00\", \"open\": 3686.63, \"high\": 3692.2000000000003, \"low\": 3686.049, \"close\": 3690.448, \"volume\": 2249.0}",
+      "{\"time\": \"2026-12-14 19:00:00+07:00\", \"open\": 3690.637, \"high\": 3698.4900000000002, \"low\": 3686.187, \"close\": 3697.6150000000002, \"volume\": 3624.0}"
     ]
   }
 }
