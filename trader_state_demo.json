@@ -5,7 +5,14 @@
     "entry_time": "2026-12-14 23:00:00+07:00",
     "side": "SHORT",
     "strategy": "prime",
-    "close_key": "close-prime-2026-12-14 23:00:00+07:00-sell"
+    "close_key": "close-prime-2026-12-14 23:00:00+07:00-sell",
+    "fill_price": 3669.321,
+    "paper_entry": 3677.9,
+    "slippage": -8.579,
+    "slippage_r": 0.7402,
+    "fill_adjusted": true,
+    "adjusted_stop": 3680.911,
+    "adjusted_target": 3640.351
   },
   "pending_idempotency": "auto-prime-2026-12-14 23:00:00+07:00-sell",
   "last_entry_strategy": "prime"
