@@ -1,1 +1,2 @@
 {"strategy": "asia", "action": "placed", "entry_time": "2026-12-14 10:45:00+07:00", "side": "SHORT", "lots": 0.1, "entry": 3703.8, "stop": 3713.7, "target": 3679.02, "actual_risk_usd": 99.0, "open_status": 202, "ack": {"operation_id": "390718288411230208", "status": "accepted", "client_request_id": "auto-asia-2026-12-14-10-45-00-07-00-sell"}, "at": "2026-12-14T04:15:00+00:00", "mode": "live"}
+{"action": "already_closed", "strategy": "asia", "position_id": "27554879", "outcome": "stop", "at": "2026-12-14T05:45:00+00:00", "mode": "live"}
