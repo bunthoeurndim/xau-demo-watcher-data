@@ -185,3 +185,16 @@
 {"action": "ws_connected", "at": "2026-12-15T11:13:16+07:00", "mode": "live"}
 {"action": "ws_disconnected", "error": "ConnectionError", "at": "2026-12-15T11:15:22+07:00", "mode": "live"}
 {"action": "ws_connected", "at": "2026-12-15T11:15:28+07:00", "mode": "live"}
+{"action": "ws_disconnected", "error": "ConnectionError", "at": "2026-12-15T11:17:34+07:00", "mode": "live"}
+{"action": "ws_connected", "at": "2026-12-15T11:17:40+07:00", "mode": "live"}
+{"action": "ws_disconnected", "error": "ConnectionError", "at": "2026-12-15T11:19:46+07:00", "mode": "live"}
+{"action": "ws_connected", "at": "2026-12-15T11:19:51+07:00", "mode": "live"}
+{"action": "ws_disconnected", "error": "ConnectionError", "at": "2026-12-15T11:21:57+07:00", "mode": "live"}
+{"action": "ws_connected", "at": "2026-12-15T11:22:02+07:00", "mode": "live"}
+{"action": "ws_disconnected", "error": "ConnectionError", "at": "2026-12-15T11:24:08+07:00", "mode": "live"}
+{"action": "ws_connected", "at": "2026-12-15T11:24:14+07:00", "mode": "live"}
+{"action": "ws_disconnected", "error": "ConnectionError", "at": "2026-12-15T11:26:19+07:00", "mode": "live"}
+{"action": "ws_connected", "at": "2026-12-15T11:26:25+07:00", "mode": "live"}
+{"action": "ws_disconnected", "error": "ConnectionError", "at": "2026-12-15T11:28:30+07:00", "mode": "live"}
+{"action": "ws_connected", "at": "2026-12-15T11:28:35+07:00", "mode": "live"}
+{"action": "ws_disconnected", "error": "ConnectionError", "at": "2026-12-15T11:30:41+07:00", "mode": "live"}
