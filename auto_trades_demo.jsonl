@@ -499,3 +499,5 @@
 {"action": "ws_connected", "at": "2026-12-15T16:56:44+07:00", "mode": "live"}
 {"action": "ws_disconnected", "error": "ConnectionError", "at": "2026-12-15T16:58:50+07:00", "mode": "live"}
 {"action": "ws_connected", "at": "2026-12-15T16:58:56+07:00", "mode": "live"}
+{"action": "ws_disconnected", "error": "ConnectionError", "at": "2026-12-15T17:01:01+07:00", "mode": "live"}
+{"action": "ws_connected", "at": "2026-12-15T17:01:07+07:00", "mode": "live"}
