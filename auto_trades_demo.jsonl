@@ -501,3 +501,12 @@
 {"action": "ws_connected", "at": "2026-12-15T16:58:56+07:00", "mode": "live"}
 {"action": "ws_disconnected", "error": "ConnectionError", "at": "2026-12-15T17:01:01+07:00", "mode": "live"}
 {"action": "ws_connected", "at": "2026-12-15T17:01:07+07:00", "mode": "live"}
+{"action": "ws_connected", "at": "2026-12-15T17:03:05+07:00", "mode": "live"}
+{"action": "ws_disconnected", "error": "ConnectionError", "at": "2026-12-15T17:05:10+07:00", "mode": "live"}
+{"action": "ws_connected", "at": "2026-12-15T17:05:16+07:00", "mode": "live"}
+{"action": "ws_disconnected", "error": "ConnectionError", "at": "2026-12-15T17:07:21+07:00", "mode": "live"}
+{"action": "ws_connected", "at": "2026-12-15T17:07:27+07:00", "mode": "live"}
+{"action": "ws_disconnected", "error": "ConnectionError", "at": "2026-12-15T17:09:32+07:00", "mode": "live"}
+{"action": "ws_connected", "at": "2026-12-15T17:09:38+07:00", "mode": "live"}
+{"action": "ws_disconnected", "error": "ConnectionError", "at": "2026-12-15T17:11:43+07:00", "mode": "live"}
+{"action": "ws_connected", "at": "2026-12-15T17:11:49+07:00", "mode": "live"}
