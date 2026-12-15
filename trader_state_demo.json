@@ -1,6 +1,23 @@
 {
-  "last_entry_time": "2026-12-14 23:00:00+07:00",
-  "open_position": null,
-  "pending_idempotency": "auto-prime-2026-12-14 23:00:00+07:00-sell",
+  "last_entry_time": "2026-12-15 20:45:00+07:00",
+  "open_position": {
+    "position_id": "28105919",
+    "entry_time": "2026-12-15 20:45:00+07:00",
+    "side": "SHORT",
+    "strategy": "prime",
+    "dir": -1,
+    "paper_entry": 3675.04,
+    "planned_stop": 3681.99,
+    "planned_target": 3657.66,
+    "lots": 0.14,
+    "close_key": "close-prime-2026-12-15 20:45:00+07:00-sell",
+    "fill_price": 3673.197,
+    "slippage": -1.843,
+    "slippage_r": 0.2652,
+    "fill_adjusted": true,
+    "adjusted_stop": 3680.147,
+    "adjusted_target": 3655.817
+  },
+  "pending_idempotency": "auto-prime-2026-12-15 20:45:00+07:00-sell",
   "last_entry_strategy": "prime"
 }
