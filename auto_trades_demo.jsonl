@@ -6,3 +6,17 @@
 {"action": "fill_adjusted", "strategy": "prime", "position_id": "27794269", "entry_time": "2026-12-14 23:00:00+07:00", "paper_entry": 3677.9, "fill_price": 3669.321, "slippage": -8.579, "slippage_r": 0.7402, "old_stop": 3689.49, "new_stop": 3680.911, "old_target": 3648.93, "new_target": 3640.351, "be_armed": false, "already": false, "order_id": "56519285", "at": "2026-12-14T17:55:04+00:00", "mode": "live"}
 {"action": "close", "strategy": "prime", "position_id": "27794269", "outcome": "timeout", "close_status": 202, "ack": {"operation_id": "390978758619693056", "status": "accepted", "client_request_id": "close-prime-2026-12-14-23-00-00-07-00-sell"}, "at": "2026-12-14T21:30:00+00:00", "mode": "live"}
 {"action": "ws_connected", "at": "2026-12-15T07:59:25+07:00", "mode": "live"}
+{"action": "ws_disconnected", "error": "ConnectionError", "at": "2026-12-15T08:01:30+07:00", "mode": "live"}
+{"action": "ws_connected", "at": "2026-12-15T08:01:35+07:00", "mode": "live"}
+{"action": "ws_disconnected", "error": "ConnectionError", "at": "2026-12-15T08:03:41+07:00", "mode": "live"}
+{"action": "ws_connected", "at": "2026-12-15T08:03:46+07:00", "mode": "live"}
+{"action": "ws_disconnected", "error": "ConnectionError", "at": "2026-12-15T08:05:51+07:00", "mode": "live"}
+{"action": "ws_connected", "at": "2026-12-15T08:05:57+07:00", "mode": "live"}
+{"action": "ws_disconnected", "error": "ConnectionError", "at": "2026-12-15T08:08:02+07:00", "mode": "live"}
+{"action": "ws_connected", "at": "2026-12-15T08:08:08+07:00", "mode": "live"}
+{"action": "ws_disconnected", "error": "ConnectionError", "at": "2026-12-15T08:10:13+07:00", "mode": "live"}
+{"action": "ws_connected", "at": "2026-12-15T08:10:18+07:00", "mode": "live"}
+{"action": "ws_disconnected", "error": "ConnectionError", "at": "2026-12-15T08:12:24+07:00", "mode": "live"}
+{"action": "ws_connected", "at": "2026-12-15T08:12:29+07:00", "mode": "live"}
+{"action": "ws_disconnected", "error": "ConnectionError", "at": "2026-12-15T08:14:34+07:00", "mode": "live"}
+{"action": "ws_connected", "at": "2026-12-15T08:14:40+07:00", "mode": "live"}
