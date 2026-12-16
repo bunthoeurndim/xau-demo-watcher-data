@@ -1,21 +1,31 @@
 {
-  "last_bar": "2026-12-16 08:15:00+07:00",
+  "last_bar": "2026-12-16 08:30:00+07:00",
   "strategies": {
     "prime": {
       "pending": null,
       "active": null
     },
     "asia": {
-      "pending": {
+      "pending": null,
+      "active": {
         "dir": -1,
         "strategy": "asia",
-        "level": 3686.27,
-        "atr": 7.68,
+        "entry": 3684.94,
+        "stop": 3692.62,
+        "target": 3665.74,
+        "stop_dist": 7.68,
+        "entry_time": "2026-12-16 08:30:00+07:00",
+        "bars_held": 0,
+        "lots": 0.13,
         "signal_time": "2026-12-16 08:15:00+07:00",
-        "deadline": "2026-12-16 11:15:00+07:00",
-        "disp_atr": 1.07
-      },
-      "active": null
+        "ctx": {
+          "fvg": true,
+          "ob": false,
+          "disp_atr": 1.07
+        },
+        "be_armed": false,
+        "be_stop": null
+      }
     }
   },
   "shadow": []
