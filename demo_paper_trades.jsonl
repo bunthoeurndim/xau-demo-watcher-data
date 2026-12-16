@@ -35,3 +35,4 @@
 {"type": "retest_outside_prime", "strategy": "prime", "time": "2026-12-16 16:30:00+07:00", "side": "SHORT", "level": 3663.13}
 {"type": "retest_outside_prime", "strategy": "asia", "time": "2026-12-16 17:00:00+07:00", "side": "SHORT", "level": 3669.01}
 {"type": "setup", "strategy": "prime", "time": "2026-12-16 20:00:00+07:00", "side": "SHORT", "level": 3647.74, "atr": 8.11}
+{"type": "entry", "strategy": "prime", "time": "2026-12-16 20:15:00+07:00", "side": "SHORT", "entry": 3640.62, "stop": 3648.73, "target": 3620.35, "lots": 0.12, "level": 3647.74, "signal_time": "2026-12-16 20:00:00+07:00"}
