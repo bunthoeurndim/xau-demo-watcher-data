@@ -2340,3 +2340,17 @@
 {"action": "ws_disconnected", "error": "ConnectionError", "at": "2026-12-17T02:15:08+07:00", "mode": "live"}
 {"action": "ws_connected", "at": "2026-12-17T02:15:14+07:00", "mode": "live"}
 {"action": "already_closed", "strategy": "prime", "position_id": "28526160", "outcome": "stop", "at": "2026-12-16T19:15:46+00:00", "mode": "live"}
+{"action": "ws_disconnected", "error": "ConnectionError", "at": "2026-12-17T02:17:19+07:00", "mode": "live"}
+{"action": "ws_connected", "at": "2026-12-17T02:17:25+07:00", "mode": "live"}
+{"action": "ws_disconnected", "error": "ConnectionError", "at": "2026-12-17T02:19:30+07:00", "mode": "live"}
+{"action": "ws_connected", "at": "2026-12-17T02:19:36+07:00", "mode": "live"}
+{"action": "ws_disconnected", "error": "ConnectionError", "at": "2026-12-17T02:21:41+07:00", "mode": "live"}
+{"action": "ws_connected", "at": "2026-12-17T02:21:48+07:00", "mode": "live"}
+{"action": "ws_disconnected", "error": "ConnectionError", "at": "2026-12-17T02:23:53+07:00", "mode": "live"}
+{"action": "ws_connected", "at": "2026-12-17T02:23:59+07:00", "mode": "live"}
+{"action": "ws_disconnected", "error": "ConnectionError", "at": "2026-12-17T02:26:05+07:00", "mode": "live"}
+{"action": "ws_connected", "at": "2026-12-17T02:26:11+07:00", "mode": "live"}
+{"action": "ws_disconnected", "error": "ConnectionError", "at": "2026-12-17T02:28:16+07:00", "mode": "live"}
+{"action": "ws_connected", "at": "2026-12-17T02:28:22+07:00", "mode": "live"}
+{"action": "ws_disconnected", "error": "ConnectionError", "at": "2026-12-17T02:30:27+07:00", "mode": "live"}
+{"action": "ws_connected", "at": "2026-12-17T02:30:33+07:00", "mode": "live"}
