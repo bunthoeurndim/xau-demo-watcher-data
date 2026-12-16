@@ -1,20 +1,12 @@
 {
-  "last_bar": "2026-12-16 16:45:00+07:00",
+  "last_bar": "2026-12-16 17:00:00+07:00",
   "strategies": {
     "prime": {
       "pending": null,
       "active": null
     },
     "asia": {
-      "pending": {
-        "dir": -1,
-        "strategy": "asia",
-        "level": 3669.01,
-        "atr": 7.09,
-        "signal_time": "2026-12-16 15:30:00+07:00",
-        "deadline": "2026-12-16 18:30:00+07:00",
-        "disp_atr": 0.47
-      },
+      "pending": null,
       "active": null
     }
   },
