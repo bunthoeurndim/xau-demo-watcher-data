@@ -42,3 +42,4 @@
 {"type": "exit", "strategy": "prime", "time": "2026-12-17 02:00:00+07:00", "side": "SHORT", "outcome": "stop", "exit_price": 3641.43, "net_R": -1.02, "pnl_usd": -102, "entry": 3629.01, "entry_time": "2026-12-16 23:00:00+07:00", "stop": 3641.43, "target": 3597.96, "lots": 0.08, "signal_time": "2026-12-16 22:45:00+07:00", "demo_exit_notified": {"at": "2026-12-17T01:51:06+07:00", "outcome": "stop", "via": "transaction_event"}}
 {"type": "setup", "strategy": "asia", "time": "2026-12-17 04:15:00+07:00", "side": "LONG", "level": 3659.83, "atr": 8.12}
 {"type": "retest_outside_prime", "strategy": "asia", "time": "2026-12-17 04:30:00+07:00", "side": "LONG", "level": 3659.83}
+{"type": "setup", "strategy": "asia", "time": "2026-12-17 06:00:00+07:00", "side": "LONG", "level": 3660.85, "atr": 7.74}
