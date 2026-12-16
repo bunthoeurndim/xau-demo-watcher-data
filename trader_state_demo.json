@@ -1,23 +1,6 @@
 {
   "last_entry_time": "2026-12-16 23:00:00+07:00",
-  "open_position": {
-    "position_id": "28526160",
-    "entry_time": "2026-12-16 23:00:00+07:00",
-    "side": "SHORT",
-    "strategy": "prime",
-    "dir": -1,
-    "paper_entry": 3629.01,
-    "planned_stop": 3641.43,
-    "planned_target": 3597.96,
-    "lots": 0.08,
-    "close_key": "close-prime-2026-12-16 23:00:00+07:00-sell",
-    "fill_price": 3625.501,
-    "slippage": -3.509,
-    "slippage_r": 0.2825,
-    "fill_adjusted": true,
-    "adjusted_stop": 3637.921,
-    "adjusted_target": 3594.451
-  },
+  "open_position": null,
   "pending_idempotency": "auto-prime-2026-12-16 23:00:00+07:00-sell",
   "last_entry_strategy": "prime",
   "demo_exit_notified": {
