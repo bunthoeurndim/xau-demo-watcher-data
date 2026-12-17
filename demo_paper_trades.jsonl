@@ -44,3 +44,4 @@
 {"type": "retest_outside_prime", "strategy": "asia", "time": "2026-12-17 04:30:00+07:00", "side": "LONG", "level": 3659.83}
 {"type": "setup", "strategy": "asia", "time": "2026-12-17 06:00:00+07:00", "side": "LONG", "level": 3660.85, "atr": 7.74}
 {"type": "retest_outside_prime", "strategy": "asia", "time": "2026-12-17 06:45:00+07:00", "side": "LONG", "level": 3660.85}
+{"type": "setup", "strategy": "asia", "time": "2026-12-17 09:00:00+07:00", "side": "LONG", "level": 3677.34, "atr": 9.75}
