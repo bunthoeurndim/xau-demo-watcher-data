@@ -35,3 +35,4 @@
 {"type": "setup", "strategy": "asia", "time": "2026-12-17 04:15:00+07:00", "side": "LONG", "level": 3659.83, "atr": 8.12, "ctx": {"fvg": false, "ob": false, "disp_atr": 0.52}, "ts": "2026-12-17 04:30:58.823741+07:00", "brain": "1.1.10"}
 {"type": "setup", "strategy": "asia", "time": "2026-12-17 06:00:00+07:00", "side": "LONG", "level": 3660.85, "atr": 7.74, "ctx": {"fvg": false, "ob": false, "disp_atr": 0.89}, "ts": "2026-12-17 06:15:56.551910+07:00", "brain": "1.1.10"}
 {"type": "setup", "strategy": "asia", "time": "2026-12-17 09:00:00+07:00", "side": "LONG", "level": 3677.34, "atr": 9.75, "ctx": {"fvg": false, "ob": false, "disp_atr": 0.8}, "ts": "2026-12-17 09:15:56.725885+07:00", "brain": "1.1.10"}
+{"type": "block", "strategy": "asia", "time": "2026-12-17 09:30:00+07:00", "side": "LONG", "reason": "usd_bias", "entry": 3682.02, "level": 3677.34, "ctx": {"fvg": true, "ob": false, "disp_atr": 0.8}, "ts": "2026-12-17 09:45:45.439864+07:00", "brain": "1.1.10"}
