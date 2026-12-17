@@ -21,12 +21,12 @@
   "pending_idempotency": "auto-prime-2026-12-17 21:15:00+07:00-sell",
   "last_entry_strategy": "prime",
   "demo_exit_notified": {
-    "entry_time": "2026-12-16 23:00:00+07:00",
+    "entry_time": "2026-12-17 21:15:00+07:00",
     "strategy": "prime",
-    "position_id": "28526160",
-    "outcome": "stop",
-    "close_price": 3637.921,
-    "at": "2026-12-17T01:51:06+07:00",
+    "position_id": "28803445",
+    "outcome": "closed",
+    "close_price": 3673.405,
+    "at": "2026-12-17T21:45:56+07:00",
     "via": "transaction_event"
   }
 }

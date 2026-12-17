@@ -48,3 +48,4 @@
 {"type": "blocked", "strategy": "asia", "time": "2026-12-17 09:30:00+07:00", "side": "LONG", "reason": "usd_bias", "entry": 3682.02, "level": 3677.34}
 {"type": "setup", "strategy": "prime", "time": "2026-12-17 21:00:00+07:00", "side": "SHORT", "level": 3670.05, "atr": 8.96}
 {"type": "entry", "strategy": "prime", "time": "2026-12-17 21:15:00+07:00", "side": "SHORT", "entry": 3666.89, "stop": 3675.85, "target": 3644.49, "lots": 0.11, "level": 3670.05, "signal_time": "2026-12-17 21:00:00+07:00"}
+{"type": "exit", "strategy": "prime", "time": "2026-12-17 21:30:00+07:00", "side": "SHORT", "outcome": "stop", "exit_price": 3675.85, "net_R": -1.03, "pnl_usd": -103, "entry": 3666.89, "entry_time": "2026-12-17 21:15:00+07:00", "stop": 3675.85, "target": 3644.49, "lots": 0.11, "signal_time": "2026-12-17 21:00:00+07:00"}
