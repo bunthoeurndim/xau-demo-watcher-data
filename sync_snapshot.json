@@ -1,12 +1,20 @@
 {
-  "version": "effafc8b4cf986a1",
-  "updated_at": "2026-12-18T08:45:45.511646+00:00",
+  "version": "e027768363c1c8b5",
+  "updated_at": "2026-12-18T09:00:54.736043+00:00",
   "files": {
     "demo_state.json": {
-      "last_bar": "2026-12-18 15:30:00+07:00",
+      "last_bar": "2026-12-18 15:45:00+07:00",
       "strategies": {
         "prime": {
-          "pending": null,
+          "pending": {
+            "dir": -1,
+            "strategy": "prime",
+            "level": 3666.66,
+            "atr": 5.37,
+            "signal_time": "2026-12-18 15:45:00+07:00",
+            "deadline": "2026-12-18 18:45:00+07:00",
+            "disp_atr": 0.56
+          },
           "active": null
         },
         "asia": {
@@ -70,7 +78,8 @@
       "{\"type\": \"exit\", \"strategy\": \"prime\", \"time\": \"2026-12-17 21:30:00+07:00\", \"side\": \"SHORT\", \"outcome\": \"stop\", \"exit_price\": 3675.85, \"net_R\": -1.03, \"pnl_usd\": -103, \"entry\": 3666.89, \"entry_time\": \"2026-12-17 21:15:00+07:00\", \"stop\": 3675.85, \"target\": 3644.49, \"lots\": 0.11, \"signal_time\": \"2026-12-17 21:00:00+07:00\"}",
       "{\"type\": \"setup\", \"strategy\": \"asia\", \"time\": \"2026-12-18 09:30:00+07:00\", \"side\": \"SHORT\", \"level\": 3685.07, \"atr\": 9.41}",
       "{\"type\": \"entry\", \"strategy\": \"asia\", \"time\": \"2026-12-18 09:45:00+07:00\", \"side\": \"SHORT\", \"entry\": 3679.62, \"stop\": 3689.03, \"target\": 3656.09, \"lots\": 0.1, \"level\": 3685.07, \"signal_time\": \"2026-12-18 09:30:00+07:00\"}",
-      "{\"type\": \"exit\", \"strategy\": \"asia\", \"time\": \"2026-12-18 14:45:00+07:00\", \"side\": \"SHORT\", \"outcome\": \"timeout\", \"exit_price\": 3669.24, \"net_R\": 1.07, \"pnl_usd\": 107, \"entry\": 3679.62, \"entry_time\": \"2026-12-18 09:45:00+07:00\", \"stop\": 3689.03, \"target\": 3656.09, \"lots\": 0.1, \"signal_time\": \"2026-12-18 09:30:00+07:00\"}"
+      "{\"type\": \"exit\", \"strategy\": \"asia\", \"time\": \"2026-12-18 14:45:00+07:00\", \"side\": \"SHORT\", \"outcome\": \"timeout\", \"exit_price\": 3669.24, \"net_R\": 1.07, \"pnl_usd\": 107, \"entry\": 3679.62, \"entry_time\": \"2026-12-18 09:45:00+07:00\", \"stop\": 3689.03, \"target\": 3656.09, \"lots\": 0.1, \"signal_time\": \"2026-12-18 09:30:00+07:00\"}",
+      "{\"type\": \"setup\", \"strategy\": \"prime\", \"time\": \"2026-12-18 15:45:00+07:00\", \"side\": \"SHORT\", \"level\": 3666.66, \"atr\": 5.37}"
     ],
     "eurusd_bias_cache.json": {
       "as_of": "2026-12-18",
@@ -4500,7 +4509,21 @@
       "{\"action\": \"ws_disconnected\", \"error\": \"ConnectionError\", \"at\": \"2026-12-18T15:42:24+07:00\", \"mode\": \"live\"}",
       "{\"action\": \"ws_connected\", \"at\": \"2026-12-18T15:42:30+07:00\", \"mode\": \"live\"}",
       "{\"action\": \"ws_disconnected\", \"error\": \"ConnectionError\", \"at\": \"2026-12-18T15:44:35+07:00\", \"mode\": \"live\"}",
-      "{\"action\": \"ws_connected\", \"at\": \"2026-12-18T15:44:41+07:00\", \"mode\": \"live\"}"
+      "{\"action\": \"ws_connected\", \"at\": \"2026-12-18T15:44:41+07:00\", \"mode\": \"live\"}",
+      "{\"action\": \"ws_disconnected\", \"error\": \"ConnectionError\", \"at\": \"2026-12-18T15:46:47+07:00\", \"mode\": \"live\"}",
+      "{\"action\": \"ws_connected\", \"at\": \"2026-12-18T15:46:53+07:00\", \"mode\": \"live\"}",
+      "{\"action\": \"ws_disconnected\", \"error\": \"ConnectionError\", \"at\": \"2026-12-18T15:48:59+07:00\", \"mode\": \"live\"}",
+      "{\"action\": \"ws_connected\", \"at\": \"2026-12-18T15:49:04+07:00\", \"mode\": \"live\"}",
+      "{\"action\": \"ws_disconnected\", \"error\": \"ConnectionError\", \"at\": \"2026-12-18T15:51:10+07:00\", \"mode\": \"live\"}",
+      "{\"action\": \"ws_connected\", \"at\": \"2026-12-18T15:51:15+07:00\", \"mode\": \"live\"}",
+      "{\"action\": \"ws_disconnected\", \"error\": \"ConnectionError\", \"at\": \"2026-12-18T15:53:20+07:00\", \"mode\": \"live\"}",
+      "{\"action\": \"ws_connected\", \"at\": \"2026-12-18T15:53:26+07:00\", \"mode\": \"live\"}",
+      "{\"action\": \"ws_disconnected\", \"error\": \"ConnectionError\", \"at\": \"2026-12-18T15:55:31+07:00\", \"mode\": \"live\"}",
+      "{\"action\": \"ws_connected\", \"at\": \"2026-12-18T15:55:37+07:00\", \"mode\": \"live\"}",
+      "{\"action\": \"ws_disconnected\", \"error\": \"ConnectionError\", \"at\": \"2026-12-18T15:57:43+07:00\", \"mode\": \"live\"}",
+      "{\"action\": \"ws_connected\", \"at\": \"2026-12-18T15:57:50+07:00\", \"mode\": \"live\"}",
+      "{\"action\": \"ws_disconnected\", \"error\": \"ConnectionError\", \"at\": \"2026-12-18T15:59:56+07:00\", \"mode\": \"live\"}",
+      "{\"action\": \"ws_connected\", \"at\": \"2026-12-18T16:00:02+07:00\", \"mode\": \"live\"}"
     ],
     "trade_journal.jsonl": [
       "{\"type\": \"setup\", \"time\": \"2026-12-11 15:00:00+07:00\", \"side\": \"LONG\", \"level\": 3702.76, \"atr\": 10.56, \"ctx\": {\"fvg\": true, \"ob\": false, \"disp_atr\": 1.08}, \"ts\": \"2026-12-11 17:45:01.047867+07:00\", \"brain\": \"1.0.0\"}",
@@ -4546,7 +4569,8 @@
       "{\"type\": \"exit\", \"strategy\": \"prime\", \"time\": \"2026-12-17 21:30:00+07:00\", \"side\": \"SHORT\", \"outcome\": \"stop\", \"exit_price\": 3675.85, \"net_R\": -1.03, \"pnl_usd\": -103, \"entry\": 3666.89, \"entry_time\": \"2026-12-17 21:15:00+07:00\", \"ctx\": {\"fvg\": false, \"ob\": false, \"disp_atr\": 0.78}, \"ts\": \"2026-12-17 21:45:55.404267+07:00\", \"brain\": \"1.1.10\"}",
       "{\"type\": \"setup\", \"strategy\": \"asia\", \"time\": \"2026-12-18 09:30:00+07:00\", \"side\": \"SHORT\", \"level\": 3685.07, \"atr\": 9.41, \"ctx\": {\"fvg\": true, \"ob\": false, \"disp_atr\": 0.91}, \"ts\": \"2026-12-18 09:45:53.880649+07:00\", \"brain\": \"1.1.10\"}",
       "{\"type\": \"entry\", \"strategy\": \"asia\", \"time\": \"2026-12-18 09:45:00+07:00\", \"side\": \"SHORT\", \"entry\": 3679.62, \"stop\": 3689.03, \"target\": 3656.09, \"lots\": 0.1, \"level\": 3685.07, \"ctx\": {\"fvg\": true, \"ob\": false, \"disp_atr\": 0.91}, \"ts\": \"2026-12-18 10:00:53.621581+07:00\", \"brain\": \"1.1.10\"}",
-      "{\"type\": \"exit\", \"strategy\": \"asia\", \"time\": \"2026-12-18 14:45:00+07:00\", \"side\": \"SHORT\", \"outcome\": \"timeout\", \"exit_price\": 3669.24, \"net_R\": 1.07, \"pnl_usd\": 107, \"entry\": 3679.62, \"entry_time\": \"2026-12-18 09:45:00+07:00\", \"ctx\": {\"fvg\": true, \"ob\": false, \"disp_atr\": 0.91}, \"ts\": \"2026-12-18 15:00:54.380978+07:00\", \"brain\": \"1.1.10\"}"
+      "{\"type\": \"exit\", \"strategy\": \"asia\", \"time\": \"2026-12-18 14:45:00+07:00\", \"side\": \"SHORT\", \"outcome\": \"timeout\", \"exit_price\": 3669.24, \"net_R\": 1.07, \"pnl_usd\": 107, \"entry\": 3679.62, \"entry_time\": \"2026-12-18 09:45:00+07:00\", \"ctx\": {\"fvg\": true, \"ob\": false, \"disp_atr\": 0.91}, \"ts\": \"2026-12-18 15:00:54.380978+07:00\", \"brain\": \"1.1.10\"}",
+      "{\"type\": \"setup\", \"strategy\": \"prime\", \"time\": \"2026-12-18 15:45:00+07:00\", \"side\": \"SHORT\", \"level\": 3666.66, \"atr\": 5.37, \"ctx\": {\"fvg\": false, \"ob\": false, \"disp_atr\": 0.56}, \"ts\": \"2026-12-18 16:00:54.635224+07:00\", \"brain\": \"1.1.10\"}"
     ],
     "xauusd_m15_candles.jsonl": [
       "{\"time\": \"2026-12-09 17:00:00+07:00\", \"open\": 3783.3540000000003, \"high\": 3788.715, \"low\": 3780.5750000000003, \"close\": 3781.706, \"volume\": 3120.0}",
@@ -5186,7 +5210,8 @@
       "{\"time\": \"2026-12-18 14:45:00+07:00\", \"open\": 3667.9230000000002, \"high\": 3672.616, \"low\": 3667.8340000000003, \"close\": 3669.235, \"volume\": 2206.0}",
       "{\"time\": \"2026-12-18 15:00:00+07:00\", \"open\": 3669.314, \"high\": 3675.571, \"low\": 3667.422, \"close\": 3671.41, \"volume\": 3016.0}",
       "{\"time\": \"2026-12-18 15:15:00+07:00\", \"open\": 3671.509, \"high\": 3672.801, \"low\": 3668.705, \"close\": 3670.739, \"volume\": 2681.0}",
-      "{\"time\": \"2026-12-18 15:30:00+07:00\", \"open\": 3670.694, \"high\": 3672.616, \"low\": 3666.659, \"close\": 3669.005, \"volume\": 2383.0}"
+      "{\"time\": \"2026-12-18 15:30:00+07:00\", \"open\": 3670.694, \"high\": 3672.616, \"low\": 3666.659, \"close\": 3669.005, \"volume\": 2383.0}",
+      "{\"time\": \"2026-12-18 15:45:00+07:00\", \"open\": 3668.814, \"high\": 3669.462, \"low\": 3664.397, \"close\": 3665.83, \"volume\": 2491.0}"
     ]
   }
 }
