@@ -1,8 +1,25 @@
 {
-  "last_entry_time": "2026-12-18 09:45:00+07:00",
-  "open_position": null,
-  "pending_idempotency": "auto-asia-2026-12-18 09:45:00+07:00-sell",
-  "last_entry_strategy": "asia",
+  "last_entry_time": "2026-12-18 21:45:00+07:00",
+  "open_position": {
+    "position_id": "29214293",
+    "entry_time": "2026-12-18 21:45:00+07:00",
+    "side": "SHORT",
+    "strategy": "prime",
+    "dir": -1,
+    "paper_entry": 3633.29,
+    "planned_stop": 3641.31,
+    "planned_target": 3613.24,
+    "lots": 0.12,
+    "close_key": "close-prime-2026-12-18 21:45:00+07:00-sell",
+    "fill_price": 3633.582,
+    "slippage": 0.292,
+    "slippage_r": 0.0364,
+    "fill_adjusted": true,
+    "adjusted_stop": 3641.602,
+    "adjusted_target": 3613.532
+  },
+  "pending_idempotency": "auto-prime-2026-12-18 21:45:00+07:00-sell",
+  "last_entry_strategy": "prime",
   "demo_exit_notified": {
     "entry_time": "2026-12-17 21:15:00+07:00",
     "strategy": "prime",
@@ -11,5 +28,42 @@
     "close_price": 3673.405,
     "at": "2026-12-17T21:45:56+07:00",
     "via": "transaction_event"
-  }
+  },
+  "open_positions": [
+    {
+      "position_id": "29214293",
+      "entry_time": "2026-12-18 21:45:00+07:00",
+      "side": "SHORT",
+      "strategy": "prime",
+      "dir": -1,
+      "paper_entry": 3633.29,
+      "planned_stop": 3641.31,
+      "planned_target": 3613.24,
+      "lots": 0.12,
+      "close_key": "close-prime-2026-12-18 21:45:00+07:00-sell",
+      "fill_price": 3633.582,
+      "slippage": 0.292,
+      "slippage_r": 0.0364,
+      "fill_adjusted": true,
+      "adjusted_stop": 3641.602,
+      "adjusted_target": 3613.532
+    }
+  ],
+  "seen_entries": [
+    "asia|2026-12-18 09:45:00+07:00",
+    "prime|2026-12-18 21:45:00+07:00"
+  ],
+  "demo_closed_early_marks": {},
+  "demo_exit_notified_marks": {
+    "prime|2026-12-17 21:15:00+07:00": {
+      "entry_time": "2026-12-17 21:15:00+07:00",
+      "strategy": "prime",
+      "position_id": "28803445",
+      "outcome": "closed",
+      "close_price": 3673.405,
+      "at": "2026-12-17T21:45:56+07:00",
+      "via": "transaction_event"
+    }
+  },
+  "demo_closed_early": null
 }
