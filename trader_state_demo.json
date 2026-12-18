@@ -1,23 +1,6 @@
 {
   "last_entry_time": "2026-12-18 09:45:00+07:00",
-  "open_position": {
-    "position_id": "28976215",
-    "entry_time": "2026-12-18 09:45:00+07:00",
-    "side": "SHORT",
-    "strategy": "asia",
-    "dir": -1,
-    "paper_entry": 3679.62,
-    "planned_stop": 3689.03,
-    "planned_target": 3656.09,
-    "lots": 0.1,
-    "close_key": "close-asia-2026-12-18 09:45:00+07:00-sell",
-    "fill_price": 3679.825,
-    "slippage": 0.205,
-    "slippage_r": 0.0218,
-    "fill_adjusted": true,
-    "adjusted_stop": 3689.235,
-    "adjusted_target": 3656.295
-  },
+  "open_position": null,
   "pending_idempotency": "auto-asia-2026-12-18 09:45:00+07:00-sell",
   "last_entry_strategy": "asia",
   "demo_exit_notified": {
