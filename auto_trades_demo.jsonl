@@ -7351,3 +7351,17 @@
 {"action": "ws_connected", "at": "2026-12-21T01:58:38+07:00", "mode": "live"}
 {"action": "ws_disconnected", "error": "ConnectionError", "at": "2026-12-21T02:00:43+07:00", "mode": "live"}
 {"action": "already_closed", "strategy": "prime", "position_id": "29214293", "entry_time": "2026-12-18 21:45:00+07:00", "outcome": "stop", "at": "2026-12-20T19:00:45+00:00", "mode": "live"}
+{"action": "ws_connected", "at": "2026-12-21T02:00:49+07:00", "mode": "live"}
+{"action": "ws_disconnected", "error": "ConnectionError", "at": "2026-12-21T02:02:54+07:00", "mode": "live"}
+{"action": "ws_connected", "at": "2026-12-21T02:02:59+07:00", "mode": "live"}
+{"action": "ws_disconnected", "error": "ConnectionError", "at": "2026-12-21T02:05:05+07:00", "mode": "live"}
+{"action": "ws_connected", "at": "2026-12-21T02:05:10+07:00", "mode": "live"}
+{"action": "ws_disconnected", "error": "ConnectionError", "at": "2026-12-21T02:07:15+07:00", "mode": "live"}
+{"action": "ws_connected", "at": "2026-12-21T02:07:21+07:00", "mode": "live"}
+{"action": "ws_disconnected", "error": "ConnectionError", "at": "2026-12-21T02:09:26+07:00", "mode": "live"}
+{"action": "ws_connected", "at": "2026-12-21T02:09:32+07:00", "mode": "live"}
+{"action": "ws_disconnected", "error": "ConnectionError", "at": "2026-12-21T02:11:37+07:00", "mode": "live"}
+{"action": "ws_connected", "at": "2026-12-21T02:11:43+07:00", "mode": "live"}
+{"action": "ws_disconnected", "error": "ConnectionError", "at": "2026-12-21T02:13:48+07:00", "mode": "live"}
+{"action": "ws_connected", "at": "2026-12-21T02:13:54+07:00", "mode": "live"}
+{"action": "already_closed", "strategy": "prime", "position_id": "29214293", "entry_time": "2026-12-18 21:45:00+07:00", "outcome": "stop", "at": "2026-12-20T19:15:45+00:00", "mode": "live"}
