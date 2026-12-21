@@ -8395,3 +8395,21 @@
 {"action": "ws_disconnected", "error": "ConnectionError", "at": "2026-12-21T19:43:50+07:00", "mode": "live"}
 {"action": "ws_connected", "at": "2026-12-21T19:43:56+07:00", "mode": "live"}
 {"action": "already_closed", "strategy": "prime", "position_id": "29214293", "entry_time": "2026-12-18 21:45:00+07:00", "outcome": "stop", "at": "2026-12-21T12:45:54+00:00", "mode": "live"}
+{"action": "ws_disconnected", "error": "ConnectionError", "at": "2026-12-21T19:46:02+07:00", "mode": "live"}
+{"action": "ws_connected", "at": "2026-12-21T19:46:07+07:00", "mode": "live"}
+{"action": "ws_disconnected", "error": "ConnectionError", "at": "2026-12-21T19:48:13+07:00", "mode": "live"}
+{"action": "ws_connected", "at": "2026-12-21T19:48:20+07:00", "mode": "live"}
+{"action": "ws_disconnected", "error": "ConnectionError", "at": "2026-12-21T19:50:25+07:00", "mode": "live"}
+{"action": "ws_connected", "at": "2026-12-21T19:50:31+07:00", "mode": "live"}
+{"action": "ws_disconnected", "error": "ConnectionError", "at": "2026-12-21T19:52:36+07:00", "mode": "live"}
+{"action": "ws_connected", "at": "2026-12-21T19:52:42+07:00", "mode": "live"}
+{"action": "ws_disconnected", "error": "ConnectionError", "at": "2026-12-21T19:54:47+07:00", "mode": "live"}
+{"action": "ws_connected", "at": "2026-12-21T19:54:53+07:00", "mode": "live"}
+{"action": "ws_disconnected", "error": "ConnectionError", "at": "2026-12-21T19:56:58+07:00", "mode": "live"}
+{"action": "ws_connected", "at": "2026-12-21T19:57:04+07:00", "mode": "live"}
+{"action": "ws_disconnected", "error": "ConnectionError", "at": "2026-12-21T19:59:10+07:00", "mode": "live"}
+{"action": "ws_connected", "at": "2026-12-21T19:59:15+07:00", "mode": "live"}
+{"action": "already_closed", "strategy": "prime", "position_id": "29214293", "entry_time": "2026-12-18 21:45:00+07:00", "outcome": "stop", "at": "2026-12-21T13:00:55+00:00", "mode": "live"}
+{"strategy": "prime", "action": "placed", "entry_time": "2026-12-21 19:45:00+07:00", "side": "SHORT", "lots": 0.19, "entry": 3637.7, "stop": 3642.75, "target": 3625.08, "actual_risk_usd": 95.95, "open_status": 202, "ack": {"operation_id": "393387361188184064", "status": "accepted", "client_request_id": "auto-prime-2026-12-21-19-45-00-07-00-sell"}, "at": "2026-12-21T13:00:55+00:00", "mode": "live"}
+{"strategy": "prime", "action": "fill_recorded", "entry_time": "2026-12-21 19:45:00+07:00", "side": "SHORT", "lots": 0.19, "paper_entry": 3637.7, "fill_price": 3641.61, "slippage": 3.91, "slippage_r": 0.7743, "position_id": "29875654", "at": "2026-12-21T13:00:55+00:00", "mode": "live"}
+{"action": "slippage_close_failed", "strategy": "prime", "position_id": "29875654", "entry_time": "2026-12-21 19:45:00+07:00", "paper_entry": 3637.7, "fill_price": 3641.61, "slippage": 3.91, "slippage_r": 0.7743, "close_status": 404, "ack": {"code": 3013, "error_message": "REQUEST_POSITION_NOT_FOUND", "description": "Check the position identifier. Use only position IDs returned by the API and make sure the position still exists for the requested account."}, "note": "close retried next cycle", "at": "2026-12-21T13:00:55+00:00", "mode": "live"}
