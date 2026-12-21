@@ -8541,3 +8541,17 @@
 {"strategy": "prime", "action": "placed", "entry_time": "2026-12-21 21:45:00+07:00", "side": "SHORT", "lots": 0.16, "entry": 3624.77, "stop": 3630.85, "target": 3609.57, "actual_risk_usd": 97.28, "open_status": 202, "ack": {"operation_id": "393417558578954240", "status": "accepted", "client_request_id": "auto-prime-2026-12-21-21-45-00-07-00-sell"}, "at": "2026-12-21T15:00:55+00:00", "mode": "live"}
 {"strategy": "prime", "action": "fill_recorded", "entry_time": "2026-12-21 21:45:00+07:00", "side": "SHORT", "lots": 0.16, "paper_entry": 3624.77, "fill_price": 3620.529, "slippage": -4.241, "slippage_r": 0.6975, "position_id": "29932246", "at": "2026-12-21T15:00:55+00:00", "mode": "live"}
 {"action": "slippage_close", "strategy": "prime", "position_id": "29932246", "entry_time": "2026-12-21 21:45:00+07:00", "paper_entry": 3624.77, "fill_price": 3620.529, "slippage": -4.241, "slippage_r": 0.6975, "guard_r": 0.3, "close_status": 202, "ack": {"operation_id": "393417565939957760", "status": "accepted", "client_request_id": "slippage-close-prime-2026-12-21-21-45-00-07-00"}, "at": "2026-12-21T15:00:55+00:00", "mode": "live"}
+{"action": "ws_disconnected", "error": "ConnectionError", "at": "2026-12-21T22:03:04+07:00", "mode": "live"}
+{"action": "ws_connected", "at": "2026-12-21T22:03:09+07:00", "mode": "live"}
+{"action": "ws_disconnected", "error": "ConnectionError", "at": "2026-12-21T22:05:14+07:00", "mode": "live"}
+{"action": "ws_connected", "at": "2026-12-21T22:05:21+07:00", "mode": "live"}
+{"action": "ws_disconnected", "error": "ConnectionError", "at": "2026-12-21T22:07:26+07:00", "mode": "live"}
+{"action": "ws_connected", "at": "2026-12-21T22:07:32+07:00", "mode": "live"}
+{"action": "ws_disconnected", "error": "ConnectionError", "at": "2026-12-21T22:09:37+07:00", "mode": "live"}
+{"action": "ws_connected", "at": "2026-12-21T22:09:42+07:00", "mode": "live"}
+{"action": "ws_disconnected", "error": "ConnectionError", "at": "2026-12-21T22:11:48+07:00", "mode": "live"}
+{"action": "ws_connected", "at": "2026-12-21T22:11:53+07:00", "mode": "live"}
+{"action": "ws_disconnected", "error": "ConnectionError", "at": "2026-12-21T22:13:59+07:00", "mode": "live"}
+{"action": "ws_connected", "at": "2026-12-21T22:14:04+07:00", "mode": "live"}
+{"action": "already_closed", "strategy": "prime", "position_id": "29214293", "entry_time": "2026-12-18 21:45:00+07:00", "outcome": "stop", "at": "2026-12-21T15:15:45+00:00", "mode": "live"}
+{"action": "already_closed", "strategy": "prime", "position_id": "29875654", "entry_time": "2026-12-21 19:45:00+07:00", "outcome": "stop", "at": "2026-12-21T15:15:45+00:00", "mode": "live"}
