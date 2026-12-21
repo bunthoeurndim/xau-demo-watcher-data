@@ -8444,3 +8444,19 @@
 {"action": "ws_connected", "at": "2026-12-21T20:29:26+07:00", "mode": "live"}
 {"action": "already_closed", "strategy": "prime", "position_id": "29214293", "entry_time": "2026-12-18 21:45:00+07:00", "outcome": "stop", "at": "2026-12-21T13:30:45+00:00", "mode": "live"}
 {"action": "already_closed", "strategy": "prime", "position_id": "29875654", "entry_time": "2026-12-21 19:45:00+07:00", "outcome": "stop", "at": "2026-12-21T13:30:45+00:00", "mode": "live"}
+{"action": "ws_disconnected", "error": "ConnectionError", "at": "2026-12-21T20:31:31+07:00", "mode": "live"}
+{"action": "ws_connected", "at": "2026-12-21T20:31:37+07:00", "mode": "live"}
+{"action": "ws_disconnected", "error": "ConnectionError", "at": "2026-12-21T20:33:42+07:00", "mode": "live"}
+{"action": "ws_connected", "at": "2026-12-21T20:33:48+07:00", "mode": "live"}
+{"action": "ws_disconnected", "error": "ConnectionError", "at": "2026-12-21T20:35:53+07:00", "mode": "live"}
+{"action": "ws_connected", "at": "2026-12-21T20:35:59+07:00", "mode": "live"}
+{"action": "ws_disconnected", "error": "ConnectionError", "at": "2026-12-21T20:38:05+07:00", "mode": "live"}
+{"action": "ws_connected", "at": "2026-12-21T20:38:11+07:00", "mode": "live"}
+{"action": "ws_disconnected", "error": "ConnectionError", "at": "2026-12-21T20:40:16+07:00", "mode": "live"}
+{"action": "ws_connected", "at": "2026-12-21T20:40:21+07:00", "mode": "live"}
+{"action": "ws_disconnected", "error": "ConnectionError", "at": "2026-12-21T20:42:27+07:00", "mode": "live"}
+{"action": "ws_connected", "at": "2026-12-21T20:42:33+07:00", "mode": "live"}
+{"action": "ws_disconnected", "error": "ConnectionError", "at": "2026-12-21T20:44:38+07:00", "mode": "live"}
+{"action": "ws_connected", "at": "2026-12-21T20:44:44+07:00", "mode": "live"}
+{"action": "already_closed", "strategy": "prime", "position_id": "29214293", "entry_time": "2026-12-18 21:45:00+07:00", "outcome": "stop", "at": "2026-12-21T13:45:45+00:00", "mode": "live"}
+{"action": "already_closed", "strategy": "prime", "position_id": "29875654", "entry_time": "2026-12-21 19:45:00+07:00", "outcome": "stop", "at": "2026-12-21T13:45:45+00:00", "mode": "live"}
