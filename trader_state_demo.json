@@ -1,5 +1,5 @@
 {
-  "last_entry_time": "2026-12-21 19:45:00+07:00",
+  "last_entry_time": "2026-12-21 21:45:00+07:00",
   "open_position": {
     "position_id": "29214293",
     "entry_time": "2026-12-18 21:45:00+07:00",
@@ -18,7 +18,7 @@
     "adjusted_stop": 3641.602,
     "adjusted_target": 3613.532
   },
-  "pending_idempotency": "auto-prime-2026-12-21 19:45:00+07:00-sell",
+  "pending_idempotency": "auto-prime-2026-12-21 21:45:00+07:00-sell",
   "last_entry_strategy": "prime",
   "demo_exit_notified": {
     "entry_time": "2026-12-21 19:45:00+07:00",
@@ -68,9 +68,18 @@
   "seen_entries": [
     "asia|2026-12-18 09:45:00+07:00",
     "prime|2026-12-18 21:45:00+07:00",
-    "prime|2026-12-21 19:45:00+07:00"
+    "prime|2026-12-21 19:45:00+07:00",
+    "prime|2026-12-21 21:45:00+07:00"
   ],
-  "demo_closed_early_marks": {},
+  "demo_closed_early_marks": {
+    "prime|2026-12-21 21:45:00+07:00": {
+      "entry_time": "2026-12-21 21:45:00+07:00",
+      "strategy": "prime",
+      "at": "2026-12-21T15:00:55+00:00",
+      "reason": "slippage_guard",
+      "slippage_r": 0.6975
+    }
+  },
   "demo_exit_notified_marks": {
     "prime|2026-12-17 21:15:00+07:00": {
       "entry_time": "2026-12-17 21:15:00+07:00",
@@ -100,5 +109,11 @@
       "via": "snapshot_absent"
     }
   },
-  "demo_closed_early": null
+  "demo_closed_early": {
+    "entry_time": "2026-12-21 21:45:00+07:00",
+    "strategy": "prime",
+    "at": "2026-12-21T15:00:55+00:00",
+    "reason": "slippage_guard",
+    "slippage_r": 0.6975
+  }
 }
