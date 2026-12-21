@@ -21,13 +21,13 @@
   "pending_idempotency": "auto-prime-2026-12-21 19:45:00+07:00-sell",
   "last_entry_strategy": "prime",
   "demo_exit_notified": {
-    "entry_time": "2026-12-18 21:45:00+07:00",
+    "entry_time": "2026-12-21 19:45:00+07:00",
     "strategy": "prime",
-    "position_id": "29214293",
-    "outcome": "stop",
-    "close_price": 3641.602,
-    "at": "2026-12-18T23:02:21+07:00",
-    "via": "transaction_event"
+    "position_id": "29875654",
+    "outcome": "closed",
+    "close_price": null,
+    "at": "2026-12-21T20:03:09+07:00",
+    "via": "snapshot_absent"
   },
   "open_positions": [
     {
@@ -89,6 +89,15 @@
       "close_price": 3641.602,
       "at": "2026-12-18T23:02:21+07:00",
       "via": "transaction_event"
+    },
+    "prime|2026-12-21 19:45:00+07:00": {
+      "entry_time": "2026-12-21 19:45:00+07:00",
+      "strategy": "prime",
+      "position_id": "29875654",
+      "outcome": "closed",
+      "close_price": null,
+      "at": "2026-12-21T20:03:09+07:00",
+      "via": "snapshot_absent"
     }
   },
   "demo_closed_early": null
