@@ -9830,3 +9830,18 @@
 {"action": "ws_connected", "at": "2026-12-22T19:27:07+07:00", "mode": "live"}
 {"action": "ws_disconnected", "error": "ConnectionError", "at": "2026-12-22T19:29:12+07:00", "mode": "live"}
 {"action": "ws_connected", "at": "2026-12-22T19:29:19+07:00", "mode": "live"}
+{"action": "ws_disconnected", "error": "ConnectionError", "at": "2026-12-22T19:31:24+07:00", "mode": "live"}
+{"action": "ws_connected", "at": "2026-12-22T19:31:31+07:00", "mode": "live"}
+{"action": "ws_disconnected", "error": "ConnectionError", "at": "2026-12-22T19:33:36+07:00", "mode": "live"}
+{"action": "ws_connected", "at": "2026-12-22T19:33:43+07:00", "mode": "live"}
+{"action": "ws_disconnected", "error": "ConnectionError", "at": "2026-12-22T19:35:48+07:00", "mode": "live"}
+{"action": "ws_connected", "at": "2026-12-22T19:35:54+07:00", "mode": "live"}
+{"action": "ws_disconnected", "error": "ConnectionError", "at": "2026-12-22T19:37:59+07:00", "mode": "live"}
+{"action": "ws_connected", "at": "2026-12-22T19:38:06+07:00", "mode": "live"}
+{"action": "ws_disconnected", "error": "ConnectionError", "at": "2026-12-22T19:40:11+07:00", "mode": "live"}
+{"action": "ws_connected", "at": "2026-12-22T19:40:17+07:00", "mode": "live"}
+{"action": "ws_disconnected", "error": "ConnectionError", "at": "2026-12-22T19:42:22+07:00", "mode": "live"}
+{"action": "ws_connected", "at": "2026-12-22T19:42:28+07:00", "mode": "live"}
+{"action": "ws_exit_detected", "strategy": "asia", "position_id": "30123290", "entry_time": "2026-12-22 14:00:00+07:00", "outcome": "target", "close_price": 3579.837, "net_r": 2.5006, "via": "transaction_event", "at": "2026-12-22T19:44:28+07:00", "mode": "live"}
+{"action": "already_closed", "strategy": "asia", "position_id": "30123290", "entry_time": "2026-12-22 14:00:00+07:00", "outcome": "target", "at": "2026-12-22T12:45:45+00:00", "mode": "live"}
+{"action": "already_closed", "strategy": "asia", "position_id": "30123290", "entry_time": "2026-12-22 14:00:00+07:00", "outcome": "target", "at": "2026-12-22T12:45:45+00:00", "mode": "live"}
