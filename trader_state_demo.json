@@ -1,24 +1,6 @@
 {
   "last_entry_time": "2026-12-22 14:00:00+07:00",
-  "open_position": {
-    "position_id": "30123290",
-    "entry_time": "2026-12-22 14:00:00+07:00",
-    "side": "SHORT",
-    "strategy": "asia",
-    "dir": -1,
-    "paper_entry": 3599.15,
-    "planned_stop": 3606.9,
-    "planned_target": 3579.77,
-    "lots": 0.12,
-    "close_key": "close-asia-2026-12-22 14:00:00+07:00-sell",
-    "fill_price": 3599.217,
-    "slippage": 0.067,
-    "slippage_r": 0.0086,
-    "fill_adjusted": true,
-    "adjusted_stop": 3606.967,
-    "adjusted_target": 3579.837,
-    "be_stop_moved_to": 3597.6
-  },
+  "open_position": null,
   "pending_idempotency": "auto-asia-2026-12-22 14:00:00+07:00-sell",
   "last_entry_strategy": "asia",
   "demo_exit_notified": {
@@ -30,27 +12,7 @@
     "at": "2026-12-22T19:44:28+07:00",
     "via": "transaction_event"
   },
-  "open_positions": [
-    {
-      "position_id": "30123290",
-      "entry_time": "2026-12-22 14:00:00+07:00",
-      "side": "SHORT",
-      "strategy": "asia",
-      "dir": -1,
-      "paper_entry": 3599.15,
-      "planned_stop": 3606.9,
-      "planned_target": 3579.77,
-      "lots": 0.12,
-      "close_key": "close-asia-2026-12-22 14:00:00+07:00-sell",
-      "fill_price": 3599.217,
-      "slippage": 0.067,
-      "slippage_r": 0.0086,
-      "fill_adjusted": true,
-      "adjusted_stop": 3606.967,
-      "adjusted_target": 3579.837,
-      "be_stop_moved_to": 3597.6
-    }
-  ],
+  "open_positions": [],
   "seen_entries": [
     "asia|2026-12-18 09:45:00+07:00",
     "prime|2026-12-18 21:45:00+07:00",
