@@ -10031,3 +10031,9 @@
 {"action": "ws_connected", "at": "2026-12-22T22:52:59+07:00", "mode": "live"}
 {"action": "ws_connected", "at": "2026-12-22T22:53:56+07:00", "mode": "live"}
 {"action": "already_closed", "strategy": "asia", "position_id": "30123290", "entry_time": "2026-12-22 14:00:00+07:00", "outcome": "target", "at": "2026-12-22T15:53:56+00:00", "mode": "live"}
+{"action": "ws_disconnected", "error": "ConnectionError", "at": "2026-12-22T22:56:01+07:00", "mode": "live"}
+{"action": "ws_connected", "at": "2026-12-22T22:56:07+07:00", "mode": "live"}
+{"action": "ws_disconnected", "error": "ConnectionError", "at": "2026-12-22T22:58:12+07:00", "mode": "live"}
+{"action": "ws_connected", "at": "2026-12-22T22:58:19+07:00", "mode": "live"}
+{"action": "ws_disconnected", "error": "ConnectionError", "at": "2026-12-22T23:00:24+07:00", "mode": "live"}
+{"action": "ws_connected", "at": "2026-12-22T23:00:30+07:00", "mode": "live"}
