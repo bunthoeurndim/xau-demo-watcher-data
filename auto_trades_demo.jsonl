@@ -9706,3 +9706,18 @@
 {"action": "ws_connected", "at": "2026-12-22T17:13:24+07:00", "mode": "live"}
 {"action": "ws_disconnected", "error": "ConnectionError", "at": "2026-12-22T17:15:30+07:00", "mode": "live"}
 {"action": "ws_connected", "at": "2026-12-22T17:15:36+07:00", "mode": "live"}
+{"action": "ws_disconnected", "error": "ConnectionError", "at": "2026-12-22T17:17:41+07:00", "mode": "live"}
+{"action": "ws_connected", "at": "2026-12-22T17:17:47+07:00", "mode": "live"}
+{"action": "ws_disconnected", "error": "ConnectionError", "at": "2026-12-22T17:19:52+07:00", "mode": "live"}
+{"action": "ws_connected", "at": "2026-12-22T17:19:58+07:00", "mode": "live"}
+{"action": "ws_disconnected", "error": "ConnectionError", "at": "2026-12-22T17:22:03+07:00", "mode": "live"}
+{"action": "ws_connected", "at": "2026-12-22T17:22:10+07:00", "mode": "live"}
+{"action": "ws_disconnected", "error": "ConnectionError", "at": "2026-12-22T17:24:15+07:00", "mode": "live"}
+{"action": "ws_connected", "at": "2026-12-22T17:24:21+07:00", "mode": "live"}
+{"action": "ws_disconnected", "error": "ConnectionError", "at": "2026-12-22T17:26:27+07:00", "mode": "live"}
+{"action": "ws_connected", "at": "2026-12-22T17:26:32+07:00", "mode": "live"}
+{"action": "ws_disconnected", "error": "ConnectionError", "at": "2026-12-22T17:28:37+07:00", "mode": "live"}
+{"action": "ws_connected", "at": "2026-12-22T17:28:44+07:00", "mode": "live"}
+{"action": "ws_disconnected", "error": "ConnectionError", "at": "2026-12-22T17:30:49+07:00", "mode": "live"}
+{"action": "ws_connected", "at": "2026-12-22T17:30:56+07:00", "mode": "live"}
+{"action": "be_stop_moved", "strategy": "asia", "position_id": "30123290", "entry_time": "2026-12-22 14:00:00+07:00", "be_stop": 3597.6, "old_stop": 3606.967, "take_profit_price": 3579.837, "already": false, "order_id": "61280235", "at": "2026-12-22T10:31:01+00:00", "mode": "live"}
