@@ -9450,3 +9450,17 @@
 {"action": "ws_connected", "at": "2026-12-22T12:42:56+07:00", "mode": "live"}
 {"action": "ws_disconnected", "error": "ConnectionError", "at": "2026-12-22T12:45:01+07:00", "mode": "live"}
 {"action": "ws_connected", "at": "2026-12-22T12:45:08+07:00", "mode": "live"}
+{"action": "ws_disconnected", "error": "ConnectionError", "at": "2026-12-22T12:47:14+07:00", "mode": "live"}
+{"action": "ws_connected", "at": "2026-12-22T12:47:20+07:00", "mode": "live"}
+{"action": "ws_disconnected", "error": "ConnectionError", "at": "2026-12-22T12:49:25+07:00", "mode": "live"}
+{"action": "ws_connected", "at": "2026-12-22T12:49:31+07:00", "mode": "live"}
+{"action": "ws_disconnected", "error": "ConnectionError", "at": "2026-12-22T12:51:37+07:00", "mode": "live"}
+{"action": "ws_connected", "at": "2026-12-22T12:51:42+07:00", "mode": "live"}
+{"action": "ws_disconnected", "error": "ConnectionError", "at": "2026-12-22T12:53:48+07:00", "mode": "live"}
+{"action": "ws_connected", "at": "2026-12-22T12:53:53+07:00", "mode": "live"}
+{"action": "ws_disconnected", "error": "ConnectionError", "at": "2026-12-22T12:55:59+07:00", "mode": "live"}
+{"action": "ws_connected", "at": "2026-12-22T12:56:05+07:00", "mode": "live"}
+{"action": "ws_disconnected", "error": "ConnectionError", "at": "2026-12-22T12:58:10+07:00", "mode": "live"}
+{"action": "ws_connected", "at": "2026-12-22T12:58:17+07:00", "mode": "live"}
+{"action": "ws_exit_detected", "strategy": "asia", "position_id": "30080989", "entry_time": "2026-12-22 11:30:00+07:00", "outcome": "stop", "close_price": 3608.883, "net_r": -1.0, "via": "transaction_event", "at": "2026-12-22T13:00:19+07:00", "mode": "live"}
+{"action": "already_closed", "strategy": "asia", "position_id": "30080989", "entry_time": "2026-12-22 11:30:00+07:00", "outcome": "stop", "at": "2026-12-22T06:00:45+00:00", "mode": "live"}
