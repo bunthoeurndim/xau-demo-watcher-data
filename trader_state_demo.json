@@ -66,7 +66,8 @@
       "slippage_r": 0.0086,
       "fill_adjusted": true,
       "adjusted_stop": 3606.967,
-      "adjusted_target": 3579.837
+      "adjusted_target": 3579.837,
+      "be_stop_moved_to": 3597.6
     }
   ],
   "seen_entries": [
