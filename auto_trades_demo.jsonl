@@ -9540,3 +9540,16 @@
 {"strategy": "asia", "action": "placed", "entry_time": "2026-12-22 14:00:00+07:00", "side": "SHORT", "lots": 0.12, "entry": 3599.15, "stop": 3606.9, "target": 3579.77, "actual_risk_usd": 93.0, "open_status": 202, "ack": {"operation_id": "393662931226591232", "status": "accepted", "client_request_id": "auto-asia-2026-12-22-14-00-00-07-00-sell"}, "at": "2026-12-22T07:15:54+00:00", "mode": "live"}
 {"strategy": "asia", "action": "fill_recorded", "entry_time": "2026-12-22 14:00:00+07:00", "side": "SHORT", "lots": 0.12, "paper_entry": 3599.15, "fill_price": 3599.217, "slippage": 0.067, "slippage_r": 0.0086, "position_id": "30123290", "at": "2026-12-22T07:15:54+00:00", "mode": "live"}
 {"action": "fill_adjusted", "strategy": "asia", "position_id": "30123290", "entry_time": "2026-12-22 14:00:00+07:00", "paper_entry": 3599.15, "fill_price": 3599.217, "slippage": 0.067, "slippage_r": 0.0086, "old_stop": 3606.9, "new_stop": 3606.967, "old_target": 3579.77, "new_target": 3579.837, "be_armed": false, "already": false, "order_id": "61280235", "at": "2026-12-22T07:15:54+00:00", "mode": "live"}
+{"action": "ws_disconnected", "error": "ConnectionError", "at": "2026-12-22T14:18:05+07:00", "mode": "live"}
+{"action": "ws_connected", "at": "2026-12-22T14:18:11+07:00", "mode": "live"}
+{"action": "ws_disconnected", "error": "ConnectionError", "at": "2026-12-22T14:20:16+07:00", "mode": "live"}
+{"action": "ws_connected", "at": "2026-12-22T14:20:22+07:00", "mode": "live"}
+{"action": "ws_disconnected", "error": "ConnectionError", "at": "2026-12-22T14:22:27+07:00", "mode": "live"}
+{"action": "ws_connected", "at": "2026-12-22T14:22:34+07:00", "mode": "live"}
+{"action": "ws_disconnected", "error": "ConnectionError", "at": "2026-12-22T14:24:39+07:00", "mode": "live"}
+{"action": "ws_connected", "at": "2026-12-22T14:24:46+07:00", "mode": "live"}
+{"action": "ws_disconnected", "error": "ConnectionError", "at": "2026-12-22T14:26:52+07:00", "mode": "live"}
+{"action": "ws_connected", "at": "2026-12-22T14:26:58+07:00", "mode": "live"}
+{"action": "ws_disconnected", "error": "ConnectionError", "at": "2026-12-22T14:29:03+07:00", "mode": "live"}
+{"action": "ws_connected", "at": "2026-12-22T14:29:09+07:00", "mode": "live"}
+{"action": "already_closed", "strategy": "asia", "position_id": "30080989", "entry_time": "2026-12-22 11:30:00+07:00", "outcome": "stop", "at": "2026-12-22T07:30:45+00:00", "mode": "live"}

@@ -1,22 +1,22 @@
 {
   "last_entry_time": "2026-12-22 14:00:00+07:00",
   "open_position": {
-    "position_id": "30080989",
-    "entry_time": "2026-12-22 11:30:00+07:00",
+    "position_id": "30123290",
+    "entry_time": "2026-12-22 14:00:00+07:00",
     "side": "SHORT",
     "strategy": "asia",
     "dir": -1,
-    "paper_entry": 3599.43,
-    "planned_stop": 3608.27,
-    "planned_target": 3577.33,
-    "lots": 0.11,
-    "close_key": "close-asia-2026-12-22 11:30:00+07:00-sell",
-    "fill_price": 3600.043,
-    "slippage": 0.613,
-    "slippage_r": 0.0693,
+    "paper_entry": 3599.15,
+    "planned_stop": 3606.9,
+    "planned_target": 3579.77,
+    "lots": 0.12,
+    "close_key": "close-asia-2026-12-22 14:00:00+07:00-sell",
+    "fill_price": 3599.217,
+    "slippage": 0.067,
+    "slippage_r": 0.0086,
     "fill_adjusted": true,
-    "adjusted_stop": 3608.883,
-    "adjusted_target": 3577.943
+    "adjusted_stop": 3606.967,
+    "adjusted_target": 3579.837
   },
   "pending_idempotency": "auto-asia-2026-12-22 14:00:00+07:00-sell",
   "last_entry_strategy": "asia",
@@ -30,24 +30,6 @@
     "via": "transaction_event"
   },
   "open_positions": [
-    {
-      "position_id": "30080989",
-      "entry_time": "2026-12-22 11:30:00+07:00",
-      "side": "SHORT",
-      "strategy": "asia",
-      "dir": -1,
-      "paper_entry": 3599.43,
-      "planned_stop": 3608.27,
-      "planned_target": 3577.33,
-      "lots": 0.11,
-      "close_key": "close-asia-2026-12-22 11:30:00+07:00-sell",
-      "fill_price": 3600.043,
-      "slippage": 0.613,
-      "slippage_r": 0.0693,
-      "fill_adjusted": true,
-      "adjusted_stop": 3608.883,
-      "adjusted_target": 3577.943
-    },
     {
       "position_id": "30123290",
       "entry_time": "2026-12-22 14:00:00+07:00",
@@ -65,6 +47,24 @@
       "fill_adjusted": true,
       "adjusted_stop": 3606.967,
       "adjusted_target": 3579.837
+    },
+    {
+      "position_id": "30080989",
+      "entry_time": "2026-12-22 11:30:00+07:00",
+      "side": "SHORT",
+      "strategy": "asia",
+      "dir": -1,
+      "paper_entry": 3599.43,
+      "planned_stop": 3608.27,
+      "planned_target": 3577.33,
+      "lots": 0.11,
+      "close_key": "close-asia-2026-12-22 11:30:00+07:00-sell",
+      "fill_price": 3600.043,
+      "slippage": 0.613,
+      "slippage_r": 0.0693,
+      "fill_adjusted": true,
+      "adjusted_stop": 3608.883,
+      "adjusted_target": 3577.943
     }
   ],
   "seen_entries": [
