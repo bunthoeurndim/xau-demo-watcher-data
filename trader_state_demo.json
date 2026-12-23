@@ -14,7 +14,10 @@
     "fill_price": 3583.932,
     "slippage": -0.418,
     "slippage_r": 0.0683,
-    "fill_adjust_notified": true
+    "fill_adjust_notified": true,
+    "fill_adjusted": true,
+    "adjusted_stop": 3590.052,
+    "adjusted_target": 3568.632
   },
   "pending_idempotency": "auto-prime-2026-12-23 21:00:00+07:00-sell",
   "last_entry_strategy": "prime",
@@ -42,7 +45,10 @@
       "fill_price": 3583.932,
       "slippage": -0.418,
       "slippage_r": 0.0683,
-      "fill_adjust_notified": true
+      "fill_adjust_notified": true,
+      "fill_adjusted": true,
+      "adjusted_stop": 3590.052,
+      "adjusted_target": 3568.632
     }
   ],
   "seen_entries": [
