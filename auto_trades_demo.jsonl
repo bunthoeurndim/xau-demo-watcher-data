@@ -12612,3 +12612,20 @@
 {"action": "ws_connected", "at": "2026-12-24T21:43:01+07:00", "mode": "live"}
 {"action": "ws_disconnected", "error": "ConnectionError", "at": "2026-12-24T21:45:06+07:00", "mode": "live"}
 {"action": "ws_connected", "at": "2026-12-24T21:45:11+07:00", "mode": "live"}
+{"action": "ws_disconnected", "error": "ConnectionError", "at": "2026-12-24T21:47:16+07:00", "mode": "live"}
+{"action": "ws_connected", "at": "2026-12-24T21:47:22+07:00", "mode": "live"}
+{"action": "ws_disconnected", "error": "ConnectionError", "at": "2026-12-24T21:49:27+07:00", "mode": "live"}
+{"action": "ws_connected", "at": "2026-12-24T21:49:33+07:00", "mode": "live"}
+{"action": "ws_disconnected", "error": "ConnectionError", "at": "2026-12-24T21:51:38+07:00", "mode": "live"}
+{"action": "ws_connected", "at": "2026-12-24T21:51:44+07:00", "mode": "live"}
+{"action": "ws_disconnected", "error": "ConnectionError", "at": "2026-12-24T21:53:49+07:00", "mode": "live"}
+{"action": "ws_connected", "at": "2026-12-24T21:53:54+07:00", "mode": "live"}
+{"action": "ws_disconnected", "error": "ConnectionError", "at": "2026-12-24T21:55:59+07:00", "mode": "live"}
+{"action": "ws_connected", "at": "2026-12-24T21:56:05+07:00", "mode": "live"}
+{"action": "ws_disconnected", "error": "ConnectionError", "at": "2026-12-24T21:58:10+07:00", "mode": "live"}
+{"action": "ws_connected", "at": "2026-12-24T21:58:16+07:00", "mode": "live"}
+{"action": "ws_disconnected", "error": "ConnectionError", "at": "2026-12-24T22:00:21+07:00", "mode": "live"}
+{"action": "ws_connected", "at": "2026-12-24T22:00:26+07:00", "mode": "live"}
+{"strategy": "prime", "action": "placed", "entry_time": "2026-12-24 21:45:00+07:00", "side": "SHORT", "lots": 0.18, "entry": 3640.59, "stop": 3645.9, "target": 3627.31, "actual_risk_usd": 95.58, "open_status": 202, "ack": {"operation_id": "394504710796607488", "status": "accepted", "client_request_id": "auto-prime-2026-12-24-21-45-00-07-00-sell"}, "at": "2026-12-24T15:00:53+00:00", "mode": "live"}
+{"strategy": "prime", "action": "fill_recorded", "entry_time": "2026-12-24 21:45:00+07:00", "side": "SHORT", "lots": 0.18, "paper_entry": 3640.59, "fill_price": 3641.674, "slippage": 1.084, "slippage_r": 0.2041, "position_id": "31013039", "at": "2026-12-24T15:00:53+00:00", "mode": "live"}
+{"action": "fill_adjusted", "strategy": "prime", "position_id": "31013039", "entry_time": "2026-12-24 21:45:00+07:00", "paper_entry": 3640.59, "fill_price": 3641.674, "slippage": 1.084, "slippage_r": 0.2041, "old_stop": 3645.9, "new_stop": 3646.984, "old_target": 3627.31, "new_target": 3628.394, "be_armed": false, "already": false, "order_id": "63129163", "at": "2026-12-24T15:00:53+00:00", "mode": "live"}
