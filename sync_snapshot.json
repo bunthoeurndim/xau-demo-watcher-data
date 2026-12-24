@@ -1,9 +1,9 @@
 {
-  "version": "83bc695759f951a6",
-  "updated_at": "2026-12-24T15:15:52.198263+00:00",
+  "version": "4789768ad5418f34",
+  "updated_at": "2026-12-24T15:30:45.659618+00:00",
   "files": {
     "demo_state.json": {
-      "last_bar": "2026-12-24 22:00:00+07:00",
+      "last_bar": "2026-12-24 22:15:00+07:00",
       "strategies": {
         "prime": {
           "pending": null,
@@ -12890,7 +12890,21 @@
       "{\"action\": \"ws_connected\", \"at\": \"2026-12-24T22:12:08+07:00\", \"mode\": \"live\"}",
       "{\"action\": \"ws_disconnected\", \"error\": \"ConnectionError\", \"at\": \"2026-12-24T22:14:13+07:00\", \"mode\": \"live\"}",
       "{\"action\": \"ws_connected\", \"at\": \"2026-12-24T22:14:18+07:00\", \"mode\": \"live\"}",
-      "{\"action\": \"already_closed\", \"strategy\": \"prime\", \"position_id\": \"31013039\", \"entry_time\": \"2026-12-24 21:45:00+07:00\", \"outcome\": \"stop\", \"at\": \"2026-12-24T15:15:51+00:00\", \"mode\": \"live\"}"
+      "{\"action\": \"already_closed\", \"strategy\": \"prime\", \"position_id\": \"31013039\", \"entry_time\": \"2026-12-24 21:45:00+07:00\", \"outcome\": \"stop\", \"at\": \"2026-12-24T15:15:51+00:00\", \"mode\": \"live\"}",
+      "{\"action\": \"ws_disconnected\", \"error\": \"ConnectionError\", \"at\": \"2026-12-24T22:16:24+07:00\", \"mode\": \"live\"}",
+      "{\"action\": \"ws_connected\", \"at\": \"2026-12-24T22:16:29+07:00\", \"mode\": \"live\"}",
+      "{\"action\": \"ws_disconnected\", \"error\": \"ConnectionError\", \"at\": \"2026-12-24T22:18:34+07:00\", \"mode\": \"live\"}",
+      "{\"action\": \"ws_connected\", \"at\": \"2026-12-24T22:18:40+07:00\", \"mode\": \"live\"}",
+      "{\"action\": \"ws_disconnected\", \"error\": \"ConnectionError\", \"at\": \"2026-12-24T22:20:45+07:00\", \"mode\": \"live\"}",
+      "{\"action\": \"ws_connected\", \"at\": \"2026-12-24T22:20:51+07:00\", \"mode\": \"live\"}",
+      "{\"action\": \"ws_disconnected\", \"error\": \"ConnectionError\", \"at\": \"2026-12-24T22:22:56+07:00\", \"mode\": \"live\"}",
+      "{\"action\": \"ws_connected\", \"at\": \"2026-12-24T22:23:01+07:00\", \"mode\": \"live\"}",
+      "{\"action\": \"ws_disconnected\", \"error\": \"ConnectionError\", \"at\": \"2026-12-24T22:25:07+07:00\", \"mode\": \"live\"}",
+      "{\"action\": \"ws_connected\", \"at\": \"2026-12-24T22:25:12+07:00\", \"mode\": \"live\"}",
+      "{\"action\": \"ws_disconnected\", \"error\": \"ConnectionError\", \"at\": \"2026-12-24T22:27:17+07:00\", \"mode\": \"live\"}",
+      "{\"action\": \"ws_connected\", \"at\": \"2026-12-24T22:27:23+07:00\", \"mode\": \"live\"}",
+      "{\"action\": \"ws_disconnected\", \"error\": \"ConnectionError\", \"at\": \"2026-12-24T22:29:28+07:00\", \"mode\": \"live\"}",
+      "{\"action\": \"ws_connected\", \"at\": \"2026-12-24T22:29:35+07:00\", \"mode\": \"live\"}"
     ],
     "trade_journal.jsonl": [
       "{\"type\": \"setup\", \"time\": \"2026-12-11 15:00:00+07:00\", \"side\": \"LONG\", \"level\": 3702.76, \"atr\": 10.56, \"ctx\": {\"fvg\": true, \"ob\": false, \"disp_atr\": 1.08}, \"ts\": \"2026-12-11 17:45:01.047867+07:00\", \"brain\": \"1.0.0\"}",
@@ -14014,7 +14028,8 @@
       "{\"time\": \"2026-12-24 21:15:00+07:00\", \"open\": 3637.235, \"high\": 3639.154, \"low\": 3634.178, \"close\": 3637.301, \"volume\": 2850.0}",
       "{\"time\": \"2026-12-24 21:30:00+07:00\", \"open\": 3637.355, \"high\": 3638.759, \"low\": 3630.9680000000003, \"close\": 3631.2110000000002, \"volume\": 4869.0}",
       "{\"time\": \"2026-12-24 21:45:00+07:00\", \"open\": 3630.948, \"high\": 3643.105, \"low\": 3630.829, \"close\": 3640.588, \"volume\": 3852.0}",
-      "{\"time\": \"2026-12-24 22:00:00+07:00\", \"open\": 3640.844, \"high\": 3648.504, \"low\": 3638.782, \"close\": 3646.934, \"volume\": 4764.0}"
+      "{\"time\": \"2026-12-24 22:00:00+07:00\", \"open\": 3640.844, \"high\": 3648.504, \"low\": 3638.782, \"close\": 3646.934, \"volume\": 4764.0}",
+      "{\"time\": \"2026-12-24 22:15:00+07:00\", \"open\": 3646.886, \"high\": 3648.826, \"low\": 3641.4320000000002, \"close\": 3642.742, \"volume\": 3446.0}"
     ]
   }
 }
