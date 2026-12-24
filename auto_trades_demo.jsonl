@@ -12726,3 +12726,17 @@
 {"action": "ws_disconnected", "error": "ConnectionError", "at": "2026-12-24T23:43:37+07:00", "mode": "live"}
 {"action": "ws_connected", "at": "2026-12-24T23:43:42+07:00", "mode": "live"}
 {"action": "ws_disconnected", "error": "ConnectionError", "at": "2026-12-24T23:45:47+07:00", "mode": "live"}
+{"action": "ws_connected", "at": "2026-12-24T23:45:53+07:00", "mode": "live"}
+{"action": "ws_disconnected", "error": "ConnectionError", "at": "2026-12-24T23:47:58+07:00", "mode": "live"}
+{"action": "ws_connected", "at": "2026-12-24T23:48:04+07:00", "mode": "live"}
+{"action": "ws_disconnected", "error": "ConnectionError", "at": "2026-12-24T23:50:09+07:00", "mode": "live"}
+{"action": "ws_connected", "at": "2026-12-24T23:50:14+07:00", "mode": "live"}
+{"action": "ws_disconnected", "error": "ConnectionError", "at": "2026-12-24T23:52:19+07:00", "mode": "live"}
+{"action": "ws_connected", "at": "2026-12-24T23:52:25+07:00", "mode": "live"}
+{"action": "ws_disconnected", "error": "ConnectionError", "at": "2026-12-24T23:54:30+07:00", "mode": "live"}
+{"action": "ws_connected", "at": "2026-12-24T23:54:36+07:00", "mode": "live"}
+{"action": "ws_disconnected", "error": "ConnectionError", "at": "2026-12-24T23:56:41+07:00", "mode": "live"}
+{"action": "ws_connected", "at": "2026-12-24T23:56:47+07:00", "mode": "live"}
+{"action": "ws_disconnected", "error": "ConnectionError", "at": "2026-12-24T23:58:52+07:00", "mode": "live"}
+{"action": "ws_connected", "at": "2026-12-24T23:58:57+07:00", "mode": "live"}
+{"strategy": "prime", "action": "blocked", "reason": "risk_gate", "entry_time": "2026-12-24 23:45:00+07:00", "side": "SHORT", "lots": 0.13, "actual_risk_usd": 94.77, "gate_reasons": ["prime: entry bar 23:45 is outside prime hours 18:00-23:00 Phnom Penh"], "at": "2026-12-24T17:00:53+00:00", "mode": "live"}
