@@ -99,3 +99,4 @@
 {"type": "retest_expired", "strategy": "asia", "time": "2026-12-24 15:00:00+07:00", "side": "LONG", "level": 3640.26}
 {"type": "setup", "strategy": "prime", "time": "2026-12-24 21:30:00+07:00", "side": "SHORT", "level": 3634.18, "atr": 5.31}
 {"type": "entry", "strategy": "prime", "time": "2026-12-24 21:45:00+07:00", "side": "SHORT", "entry": 3640.59, "stop": 3645.9, "target": 3627.31, "lots": 0.18, "level": 3634.18, "signal_time": "2026-12-24 21:30:00+07:00"}
+{"type": "exit", "strategy": "prime", "time": "2026-12-24 22:00:00+07:00", "side": "SHORT", "outcome": "stop", "exit_price": 3645.9, "net_R": -1.06, "pnl_usd": -106, "entry": 3640.59, "entry_time": "2026-12-24 21:45:00+07:00", "stop": 3645.9, "target": 3627.31, "lots": 0.18, "signal_time": "2026-12-24 21:30:00+07:00", "demo_exit_notified": {"at": "2026-12-24T22:05:36+07:00", "outcome": "stop", "via": "transaction_event"}}
