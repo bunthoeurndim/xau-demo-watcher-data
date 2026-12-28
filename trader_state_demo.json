@@ -17,7 +17,8 @@
     "fill_adjust_notified": true,
     "fill_adjusted": true,
     "adjusted_stop": 3621.612,
-    "adjusted_target": 3587.272
+    "adjusted_target": 3587.272,
+    "be_stop_moved_to": 3612.27
   },
   "pending_idempotency": "auto-asia-2026-12-28 11:30:00+07:00-sell",
   "last_entry_strategy": "asia",
@@ -48,7 +49,8 @@
       "fill_adjust_notified": true,
       "fill_adjusted": true,
       "adjusted_stop": 3621.612,
-      "adjusted_target": 3587.272
+      "adjusted_target": 3587.272,
+      "be_stop_moved_to": 3612.27
     }
   ],
   "seen_entries": [
