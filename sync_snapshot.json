@@ -1,9 +1,9 @@
 {
-  "version": "e5a76e1410b1253c",
-  "updated_at": "2026-12-28T08:15:46.094583+00:00",
+  "version": "4c74dacb94c8bf80",
+  "updated_at": "2026-12-28T08:30:45.689846+00:00",
   "files": {
     "demo_state.json": {
-      "last_bar": "2026-12-28 15:00:00+07:00",
+      "last_bar": "2026-12-28 15:15:00+07:00",
       "strategies": {
         "prime": {
           "pending": null,
@@ -17819,7 +17819,21 @@
       "{\"action\": \"ws_connected\", \"at\": \"2026-12-28T15:11:50+07:00\", \"mode\": \"live\"}",
       "{\"action\": \"ws_disconnected\", \"error\": \"ConnectionError\", \"at\": \"2026-12-28T15:13:55+07:00\", \"mode\": \"live\"}",
       "{\"action\": \"ws_connected\", \"at\": \"2026-12-28T15:14:01+07:00\", \"mode\": \"live\"}",
-      "{\"action\": \"already_closed\", \"strategy\": \"asia\", \"position_id\": \"31821165\", \"entry_time\": \"2026-12-28 11:30:00+07:00\", \"outcome\": \"target\", \"at\": \"2026-12-28T08:15:45+00:00\", \"mode\": \"live\"}"
+      "{\"action\": \"already_closed\", \"strategy\": \"asia\", \"position_id\": \"31821165\", \"entry_time\": \"2026-12-28 11:30:00+07:00\", \"outcome\": \"target\", \"at\": \"2026-12-28T08:15:45+00:00\", \"mode\": \"live\"}",
+      "{\"action\": \"ws_disconnected\", \"error\": \"ConnectionError\", \"at\": \"2026-12-28T15:16:06+07:00\", \"mode\": \"live\"}",
+      "{\"action\": \"ws_connected\", \"at\": \"2026-12-28T15:16:12+07:00\", \"mode\": \"live\"}",
+      "{\"action\": \"ws_disconnected\", \"error\": \"ConnectionError\", \"at\": \"2026-12-28T15:18:17+07:00\", \"mode\": \"live\"}",
+      "{\"action\": \"ws_connected\", \"at\": \"2026-12-28T15:18:23+07:00\", \"mode\": \"live\"}",
+      "{\"action\": \"ws_disconnected\", \"error\": \"ConnectionError\", \"at\": \"2026-12-28T15:20:28+07:00\", \"mode\": \"live\"}",
+      "{\"action\": \"ws_connected\", \"at\": \"2026-12-28T15:20:34+07:00\", \"mode\": \"live\"}",
+      "{\"action\": \"ws_disconnected\", \"error\": \"ConnectionError\", \"at\": \"2026-12-28T15:22:39+07:00\", \"mode\": \"live\"}",
+      "{\"action\": \"ws_connected\", \"at\": \"2026-12-28T15:22:45+07:00\", \"mode\": \"live\"}",
+      "{\"action\": \"ws_disconnected\", \"error\": \"ConnectionError\", \"at\": \"2026-12-28T15:24:50+07:00\", \"mode\": \"live\"}",
+      "{\"action\": \"ws_connected\", \"at\": \"2026-12-28T15:24:56+07:00\", \"mode\": \"live\"}",
+      "{\"action\": \"ws_disconnected\", \"error\": \"ConnectionError\", \"at\": \"2026-12-28T15:27:01+07:00\", \"mode\": \"live\"}",
+      "{\"action\": \"ws_connected\", \"at\": \"2026-12-28T15:27:07+07:00\", \"mode\": \"live\"}",
+      "{\"action\": \"ws_disconnected\", \"error\": \"ConnectionError\", \"at\": \"2026-12-28T15:29:12+07:00\", \"mode\": \"live\"}",
+      "{\"action\": \"ws_connected\", \"at\": \"2026-12-28T15:29:17+07:00\", \"mode\": \"live\"}"
     ],
     "trade_journal.jsonl": [
       "{\"type\": \"setup\", \"time\": \"2026-12-11 15:00:00+07:00\", \"side\": \"LONG\", \"level\": 3702.76, \"atr\": 10.56, \"ctx\": {\"fvg\": true, \"ob\": false, \"disp_atr\": 1.08}, \"ts\": \"2026-12-11 17:45:01.047867+07:00\", \"brain\": \"1.0.0\"}",
@@ -19004,7 +19018,8 @@
       "{\"time\": \"2026-12-28 14:15:00+07:00\", \"open\": 3601.8340000000003, \"high\": 3603.121, \"low\": 3597.948, \"close\": 3599.103, \"volume\": 4118.0}",
       "{\"time\": \"2026-12-28 14:30:00+07:00\", \"open\": 3598.8360000000002, \"high\": 3600.262, \"low\": 3593.035, \"close\": 3593.395, \"volume\": 3170.0}",
       "{\"time\": \"2026-12-28 14:45:00+07:00\", \"open\": 3593.1330000000003, \"high\": 3597.482, \"low\": 3587.994, \"close\": 3595.3920000000003, \"volume\": 3805.0}",
-      "{\"time\": \"2026-12-28 15:00:00+07:00\", \"open\": 3595.342, \"high\": 3602.851, \"low\": 3594.926, \"close\": 3599.021, \"volume\": 4674.0}"
+      "{\"time\": \"2026-12-28 15:00:00+07:00\", \"open\": 3595.342, \"high\": 3602.851, \"low\": 3594.926, \"close\": 3599.021, \"volume\": 4674.0}",
+      "{\"time\": \"2026-12-28 15:15:00+07:00\", \"open\": 3599.0280000000002, \"high\": 3603.216, \"low\": 3597.1710000000003, \"close\": 3598.981, \"volume\": 2970.0}"
     ]
   }
 }
