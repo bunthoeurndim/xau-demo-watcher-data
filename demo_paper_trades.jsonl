@@ -111,3 +111,4 @@
 {"type": "be_armed", "strategy": "asia", "time": "2026-12-28 14:30:00+07:00", "side": "SHORT", "entry": 3614.23, "entry_time": "2026-12-28 11:30:00+07:00", "be_stop": 3612.27, "target": 3589.7, "trigger_time": "2026-12-28 14:30:00+07:00"}
 {"type": "exit", "strategy": "asia", "time": "2026-12-28 14:45:00+07:00", "side": "SHORT", "outcome": "target", "exit_price": 3589.7, "net_R": 2.47, "pnl_usd": 247, "entry": 3614.23, "entry_time": "2026-12-28 11:30:00+07:00", "stop": 3624.04, "target": 3589.7, "lots": 0.1, "signal_time": "2026-12-28 09:30:00+07:00"}
 {"type": "setup", "strategy": "prime", "time": "2026-12-28 20:15:00+07:00", "side": "SHORT", "level": 3587.57, "atr": 6.14}
+{"type": "entry", "strategy": "prime", "time": "2026-12-28 20:30:00+07:00", "side": "SHORT", "entry": 3591.36, "stop": 3597.49, "target": 3576.01, "lots": 0.16, "level": 3587.57, "signal_time": "2026-12-28 20:15:00+07:00"}
