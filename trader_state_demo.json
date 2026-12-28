@@ -14,7 +14,10 @@
     "fill_price": 3611.802,
     "slippage": -2.428,
     "slippage_r": 0.2475,
-    "fill_adjust_notified": true
+    "fill_adjust_notified": true,
+    "fill_adjusted": true,
+    "adjusted_stop": 3621.612,
+    "adjusted_target": 3587.272
   },
   "pending_idempotency": "auto-asia-2026-12-28 11:30:00+07:00-sell",
   "last_entry_strategy": "asia",
@@ -42,7 +45,10 @@
       "fill_price": 3611.802,
       "slippage": -2.428,
       "slippage_r": 0.2475,
-      "fill_adjust_notified": true
+      "fill_adjust_notified": true,
+      "fill_adjusted": true,
+      "adjusted_stop": 3621.612,
+      "adjusted_target": 3587.272
     }
   ],
   "seen_entries": [
