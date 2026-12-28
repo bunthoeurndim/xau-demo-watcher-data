@@ -23,12 +23,12 @@
   "pending_idempotency": "auto-asia-2026-12-28 11:30:00+07:00-sell",
   "last_entry_strategy": "asia",
   "demo_exit_notified": {
-    "entry_time": "2026-12-24 21:45:00+07:00",
-    "strategy": "prime",
-    "position_id": "31013039",
-    "outcome": "stop",
-    "close_price": 3646.984,
-    "at": "2026-12-24T22:05:36+07:00",
+    "entry_time": "2026-12-28 11:30:00+07:00",
+    "strategy": "asia",
+    "position_id": "31821165",
+    "outcome": "closed",
+    "close_price": 3596.987,
+    "at": "2026-12-28T15:00:55+07:00",
     "via": "transaction_event"
   },
   "open_positions": [
@@ -155,6 +155,15 @@
       "outcome": "stop",
       "close_price": 3646.984,
       "at": "2026-12-24T22:05:36+07:00",
+      "via": "transaction_event"
+    },
+    "asia|2026-12-28 11:30:00+07:00": {
+      "entry_time": "2026-12-28 11:30:00+07:00",
+      "strategy": "asia",
+      "position_id": "31821165",
+      "outcome": "closed",
+      "close_price": 3596.987,
+      "at": "2026-12-28T15:00:55+07:00",
       "via": "transaction_event"
     }
   },

@@ -17516,3 +17516,17 @@
 {"action": "ws_disconnected", "error": "ConnectionError", "at": "2026-12-28T14:44:48+07:00", "mode": "live"}
 {"action": "ws_connected", "at": "2026-12-28T14:44:54+07:00", "mode": "live"}
 {"action": "be_stop_moved", "strategy": "asia", "position_id": "31821165", "entry_time": "2026-12-28 11:30:00+07:00", "be_stop": 3612.27, "old_stop": 3621.612, "take_profit_price": 3587.272, "already": false, "order_id": "64786625", "at": "2026-12-28T07:45:53+00:00", "mode": "live"}
+{"action": "ws_disconnected", "error": "ConnectionError", "at": "2026-12-28T14:47:59+07:00", "mode": "live"}
+{"action": "ws_connected", "at": "2026-12-28T14:48:05+07:00", "mode": "live"}
+{"action": "ws_disconnected", "error": "ConnectionError", "at": "2026-12-28T14:50:10+07:00", "mode": "live"}
+{"action": "ws_connected", "at": "2026-12-28T14:50:15+07:00", "mode": "live"}
+{"action": "ws_disconnected", "error": "ConnectionError", "at": "2026-12-28T14:52:21+07:00", "mode": "live"}
+{"action": "ws_connected", "at": "2026-12-28T14:52:26+07:00", "mode": "live"}
+{"action": "ws_disconnected", "error": "ConnectionError", "at": "2026-12-28T14:54:32+07:00", "mode": "live"}
+{"action": "ws_connected", "at": "2026-12-28T14:54:37+07:00", "mode": "live"}
+{"action": "ws_disconnected", "error": "ConnectionError", "at": "2026-12-28T14:56:42+07:00", "mode": "live"}
+{"action": "ws_connected", "at": "2026-12-28T14:56:48+07:00", "mode": "live"}
+{"action": "ws_disconnected", "error": "ConnectionError", "at": "2026-12-28T14:58:53+07:00", "mode": "live"}
+{"action": "ws_connected", "at": "2026-12-28T14:58:59+07:00", "mode": "live"}
+{"action": "close", "strategy": "asia", "position_id": "31821165", "entry_time": "2026-12-28 11:30:00+07:00", "outcome": "target", "close_status": 202, "ack": {"operation_id": "395848576699203584", "status": "accepted", "client_request_id": "close-asia-2026-12-28-11-30-00-07-00-sell"}, "at": "2026-12-28T08:00:54+00:00", "mode": "live"}
+{"action": "ws_exit_detected", "strategy": "asia", "position_id": "31821165", "entry_time": "2026-12-28 11:30:00+07:00", "outcome": "closed", "close_price": 3596.987, "net_r": 1.5102, "via": "transaction_event", "at": "2026-12-28T15:00:55+07:00", "mode": "live"}
