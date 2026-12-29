@@ -118,3 +118,4 @@
 {"type": "setup", "strategy": "asia", "time": "2026-12-29 08:00:00+07:00", "side": "LONG", "level": 3608.86, "atr": 5.53}
 {"type": "blocked", "strategy": "asia", "time": "2026-12-29 08:15:00+07:00", "side": "LONG", "reason": "usd_bias", "entry": 3611.78, "level": 3608.86}
 {"type": "setup", "strategy": "prime", "time": "2026-12-29 17:15:00+07:00", "side": "SHORT", "level": 3601.3, "atr": 6.22}
+{"type": "retest_expired", "strategy": "prime", "time": "2026-12-29 20:30:00+07:00", "side": "SHORT", "level": 3601.3}
