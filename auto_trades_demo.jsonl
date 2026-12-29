@@ -18691,3 +18691,10 @@
 {"action": "ws_connected", "at": "2026-12-29T11:59:40+07:00", "mode": "live"}
 {"action": "ws_connected", "at": "2026-12-29T12:01:06+07:00", "mode": "live"}
 {"action": "ws_connected", "at": "2026-12-29T12:01:14+07:00", "mode": "live"}
+{"action": "ws_disconnected", "error": "ConnectionError", "at": "2026-12-29T12:03:19+07:00", "mode": "live"}
+{"action": "ws_connected", "at": "2026-12-29T12:03:24+07:00", "mode": "live"}
+{"action": "ws_disconnected", "error": "ConnectionError", "at": "2026-12-29T12:05:29+07:00", "mode": "live"}
+{"action": "ws_connected", "at": "2026-12-29T12:05:35+07:00", "mode": "live"}
+{"action": "ws_disconnected", "error": "ConnectionError", "at": "2026-12-29T12:07:40+07:00", "mode": "live"}
+{"action": "ws_connected", "at": "2026-12-29T12:07:46+07:00", "mode": "live"}
+{"action": "ws_connected", "at": "2026-12-29T12:08:56+07:00", "mode": "live"}
