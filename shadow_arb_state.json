@@ -1,0 +1,13 @@
+{
+  "days": {
+    "2026-12-29": {
+      "entry_sent": true,
+      "exit_sent": true,
+      "recap_sent": true,
+      "setup_sent": true
+    },
+    "2026-12-30": {
+      "setup_sent": true
+    }
+  }
+}
