@@ -20522,3 +20522,15 @@
 {"strategy": "prime", "action": "placed", "entry_time": "2026-12-30 21:00:00+07:00", "side": "SHORT", "lots": 0.21, "entry": 3546.52, "stop": 3551.17, "target": 3534.89, "actual_risk_usd": 97.65, "open_status": 202, "ack": {"operation_id": "396667718356434944", "status": "accepted", "client_request_id": "auto-prime-2026-12-30-21-00-00-07-00-sell"}, "at": "2026-12-30T14:15:54+00:00", "mode": "live"}
 {"strategy": "prime", "action": "fill_recorded", "entry_time": "2026-12-30 21:00:00+07:00", "side": "SHORT", "lots": 0.21, "paper_entry": 3546.52, "fill_price": 3550.202, "slippage": 3.682, "slippage_r": 0.7918, "position_id": "32748657", "at": "2026-12-30T14:15:54+00:00", "mode": "live"}
 {"action": "slippage_close", "strategy": "prime", "position_id": "32748657", "entry_time": "2026-12-30 21:00:00+07:00", "paper_entry": 3546.52, "fill_price": 3550.202, "slippage": 3.682, "slippage_r": 0.7918, "guard_r": 0.3, "close_status": 202, "ack": {"operation_id": "396667725067321344", "status": "accepted", "client_request_id": "slippage-close-prime-2026-12-30-21-00-00-07-00"}, "at": "2026-12-30T14:15:54+00:00", "mode": "live"}
+{"action": "ws_disconnected", "error": "ConnectionError", "at": "2026-12-30T21:18:01+07:00", "mode": "live"}
+{"action": "ws_connected", "at": "2026-12-30T21:18:08+07:00", "mode": "live"}
+{"action": "ws_disconnected", "error": "ConnectionError", "at": "2026-12-30T21:20:13+07:00", "mode": "live"}
+{"action": "ws_connected", "at": "2026-12-30T21:20:19+07:00", "mode": "live"}
+{"action": "ws_disconnected", "error": "ConnectionError", "at": "2026-12-30T21:22:24+07:00", "mode": "live"}
+{"action": "ws_connected", "at": "2026-12-30T21:22:30+07:00", "mode": "live"}
+{"action": "ws_disconnected", "error": "ConnectionError", "at": "2026-12-30T21:24:35+07:00", "mode": "live"}
+{"action": "ws_connected", "at": "2026-12-30T21:24:41+07:00", "mode": "live"}
+{"action": "ws_disconnected", "error": "ConnectionError", "at": "2026-12-30T21:26:46+07:00", "mode": "live"}
+{"action": "ws_connected", "at": "2026-12-30T21:26:52+07:00", "mode": "live"}
+{"action": "ws_disconnected", "error": "ConnectionError", "at": "2026-12-30T21:28:58+07:00", "mode": "live"}
+{"action": "ws_connected", "at": "2026-12-30T21:29:03+07:00", "mode": "live"}
