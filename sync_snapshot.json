@@ -1,9 +1,9 @@
 {
-  "version": "4693c64ccd89ea20",
-  "updated_at": "2026-12-30T05:45:45.713450+00:00",
+  "version": "d43c00d1d568e703",
+  "updated_at": "2026-12-30T06:00:45.772444+00:00",
   "files": {
     "demo_state.json": {
-      "last_bar": "2026-12-30 12:30:00+07:00",
+      "last_bar": "2026-12-30 12:45:00+07:00",
       "strategies": {
         "prime": {
           "pending": null,
@@ -20354,7 +20354,21 @@
       "{\"action\": \"ws_disconnected\", \"error\": \"ConnectionError\", \"at\": \"2026-12-30T12:41:42+07:00\", \"mode\": \"live\"}",
       "{\"action\": \"ws_connected\", \"at\": \"2026-12-30T12:41:48+07:00\", \"mode\": \"live\"}",
       "{\"action\": \"ws_disconnected\", \"error\": \"ConnectionError\", \"at\": \"2026-12-30T12:43:53+07:00\", \"mode\": \"live\"}",
-      "{\"action\": \"ws_connected\", \"at\": \"2026-12-30T12:44:00+07:00\", \"mode\": \"live\"}"
+      "{\"action\": \"ws_connected\", \"at\": \"2026-12-30T12:44:00+07:00\", \"mode\": \"live\"}",
+      "{\"action\": \"ws_disconnected\", \"error\": \"ConnectionError\", \"at\": \"2026-12-30T12:46:05+07:00\", \"mode\": \"live\"}",
+      "{\"action\": \"ws_connected\", \"at\": \"2026-12-30T12:46:11+07:00\", \"mode\": \"live\"}",
+      "{\"action\": \"ws_disconnected\", \"error\": \"ConnectionError\", \"at\": \"2026-12-30T12:48:16+07:00\", \"mode\": \"live\"}",
+      "{\"action\": \"ws_connected\", \"at\": \"2026-12-30T12:48:21+07:00\", \"mode\": \"live\"}",
+      "{\"action\": \"ws_disconnected\", \"error\": \"ConnectionError\", \"at\": \"2026-12-30T12:50:27+07:00\", \"mode\": \"live\"}",
+      "{\"action\": \"ws_connected\", \"at\": \"2026-12-30T12:50:32+07:00\", \"mode\": \"live\"}",
+      "{\"action\": \"ws_disconnected\", \"error\": \"ConnectionError\", \"at\": \"2026-12-30T12:52:38+07:00\", \"mode\": \"live\"}",
+      "{\"action\": \"ws_connected\", \"at\": \"2026-12-30T12:52:44+07:00\", \"mode\": \"live\"}",
+      "{\"action\": \"ws_disconnected\", \"error\": \"ConnectionError\", \"at\": \"2026-12-30T12:54:49+07:00\", \"mode\": \"live\"}",
+      "{\"action\": \"ws_connected\", \"at\": \"2026-12-30T12:54:55+07:00\", \"mode\": \"live\"}",
+      "{\"action\": \"ws_disconnected\", \"error\": \"ConnectionError\", \"at\": \"2026-12-30T12:57:00+07:00\", \"mode\": \"live\"}",
+      "{\"action\": \"ws_connected\", \"at\": \"2026-12-30T12:57:07+07:00\", \"mode\": \"live\"}",
+      "{\"action\": \"ws_disconnected\", \"error\": \"ConnectionError\", \"at\": \"2026-12-30T12:59:12+07:00\", \"mode\": \"live\"}",
+      "{\"action\": \"ws_connected\", \"at\": \"2026-12-30T12:59:18+07:00\", \"mode\": \"live\"}"
     ],
     "trade_journal.jsonl": [
       "{\"type\": \"setup\", \"time\": \"2026-12-11 15:00:00+07:00\", \"side\": \"LONG\", \"level\": 3702.76, \"atr\": 10.56, \"ctx\": {\"fvg\": true, \"ob\": false, \"disp_atr\": 1.08}, \"ts\": \"2026-12-11 17:45:01.047867+07:00\", \"brain\": \"1.0.0\"}",
@@ -21723,7 +21737,8 @@
       "{\"time\": \"2026-12-30 11:45:00+07:00\", \"open\": 3549.541, \"high\": 3556.141, \"low\": 3549.23, \"close\": 3555.699, \"volume\": 2144.0}",
       "{\"time\": \"2026-12-30 12:00:00+07:00\", \"open\": 3555.649, \"high\": 3565.319, \"low\": 3555.2580000000003, \"close\": 3564.4320000000002, \"volume\": 2935.0}",
       "{\"time\": \"2026-12-30 12:15:00+07:00\", \"open\": 3564.3360000000002, \"high\": 3565.685, \"low\": 3558.92, \"close\": 3561.264, \"volume\": 2885.0}",
-      "{\"time\": \"2026-12-30 12:30:00+07:00\", \"open\": 3561.3070000000002, \"high\": 3568.838, \"low\": 3561.149, \"close\": 3565.101, \"volume\": 4642.0}"
+      "{\"time\": \"2026-12-30 12:30:00+07:00\", \"open\": 3561.3070000000002, \"high\": 3568.838, \"low\": 3561.149, \"close\": 3565.101, \"volume\": 4642.0}",
+      "{\"time\": \"2026-12-30 12:45:00+07:00\", \"open\": 3565.146, \"high\": 3567.087, \"low\": 3561.8250000000003, \"close\": 3566.627, \"volume\": 2871.0}"
     ]
   }
 }
