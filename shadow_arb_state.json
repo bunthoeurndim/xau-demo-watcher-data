@@ -10,6 +10,8 @@
       "recap_sent": true,
       "setup_sent": true
     },
-    "2026-12-31": {}
+    "2026-12-31": {
+      "setup_sent": true
+    }
   }
 }
